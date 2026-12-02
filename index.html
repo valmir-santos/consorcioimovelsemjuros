@@ -408,10 +408,10 @@
               </div>
             </div>
 
-            <!-- Coluna de fotografia editorial com elemento quebrando a grade -->
-            <div class="lg:col-span-5 relative">
+            <!-- Coluna de fotografia editorial -->
+            <div class="lg:col-span-5 flex flex-col gap-4">
               <figure class="border border-[#DBD5C9] bg-white">
-                <div class="relative aspect-[4/4.6] bg-[#EAE6DC] overflow-hidden">
+                <div class="relative aspect-[4/4.2] bg-[#EAE6DC] overflow-hidden">
                   <img
                     src="/images/hero-sp-keys.webp"
                     width="1200"
@@ -423,18 +423,20 @@
                     class="w-full h-full object-cover object-center"
                   />
                 </div>
-                <figcaption class="px-5 py-3.5 text-xs text-[#3D4045] bg-white border-t border-[#DBD5C9] leading-snug">
+                <figcaption class="px-5 py-3.5 text-xs text-[#3D4045] bg-white border-t border-[#DBD5C9] leading-relaxed">
                   <span class="font-semibold text-[#141619]">[FOTO REAL:</span> substituir por foto do consultor ou entrega de chaves no Belenzinho<span class="font-semibold text-[#141619]">]</span> · Acompanhamento em SP e mais 7 estados.
                 </figcaption>
               </figure>
 
-              <!-- Cartucho de dado real quebrando a borda inferior da grade -->
-              <div class="mt-4 lg:mt-0 lg:absolute lg:-bottom-6 lg:-left-8 bg-[#141619] text-white px-6 py-4 border border-[#141619] max-w-xs">
-                <p class="editorial-kicker text-[#A8B0AC]">Grupos Ademicon</p>
-                <p class="mt-1 font-display text-2xl font-bold tabular-nums leading-tight">
-                  0% de juros compostos
-                </p>
-                <p class="mt-1 text-xs text-[#D3D0C8]">
+              <!-- Faixa de dado real sem sobreposição -->
+              <div class="bg-[#141619] text-white px-6 py-5 border border-[#141619] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <p class="editorial-kicker text-[#8EC9AD]">Grupos Ademicon</p>
+                  <p class="mt-1 font-display text-xl sm:text-2xl font-bold tabular-nums leading-tight">
+                    0% de juros compostos
+                  </p>
+                </div>
+                <p class="text-xs text-[#D3D0C8] sm:max-w-[210px] leading-relaxed">
                   Apenas taxa de administração e fundo de reserva definidos em contrato.
                 </p>
               </div>
