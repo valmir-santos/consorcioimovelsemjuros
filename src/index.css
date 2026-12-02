@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-navy-950: #0f213d;
+  --color-navy-900: #1a3560;
+  --color-navy-800: #23467a;
+  --color-navy-700: #2f5792;
+  --color-amber-500: #e8900c;
+  --color-amber-600: #d17f06;
+  --color-amber-700: #9d5e00;
+  --color-surface-muted: #f4f6f9;
+  --color-ink-900: #102038;
+  --color-ink-700: #33445e;
+  --color-ink-600: #4c5d75;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  [tabindex="0"]:focus-visible {
+    outline: 2px solid #e8900c;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom accessible range slider for the quick WhatsApp simulator */
+input[type="range"].sim-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #d8e0ec;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+input[type="range"].sim-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1a3560;
+  border: 3px solid #e8900c;
+  cursor: pointer;
+}
+
+input[type="range"].sim-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1a3560;
+  border: 3px solid #e8900c;
+  cursor: pointer;
+}
+
+/* Interactive Brazil coverage map states */
+.br-state-covered {
+  fill: #1a3560;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: fill 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.br-state-covered:hover,
+.br-state-covered[aria-pressed="true"] {
+  fill: #e8900c;
+}
+
+.br-state-sp {
+  fill: #1a3560;
+}
+
+.br-state-sp[aria-pressed="true"] {
+  fill: #e8900c;
+}
+
+.br-state-other {
+  fill: #e5ebf3;
+  stroke: #ffffff;
+  stroke-width: 1.2;
+}
+
+/* Mobile navigation drawer */
+#mobile-nav[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

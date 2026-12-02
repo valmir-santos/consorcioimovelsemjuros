@@ -1,0 +1,8 @@
+{
+  "name": "Consórcio Imóvel Sem Juros",
+  "description": "Representante autorizado da Ademicon em São Paulo. Consórcio de imóvel, automóvel e máquinas pesadas sem juros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
