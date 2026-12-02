@@ -3,5 +3,67 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/hello-world",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hello-world/",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/outros-consorcios",
+      "destination": "/consorcio-de-maquinas-pesadas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/outros-consorcios/",
+      "destination": "/consorcio-de-maquinas-pesadas/",
+      "statusCode": 301
+    },
+    {
+      "source": "/como-funciona-lance-embutido",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/como-funciona-lance-embutido/",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/maximizando-suas-chances-as-facilidades-de-dar-lances-em-consorcios",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/maximizando-suas-chances-as-facilidades-de-dar-lances-em-consorcios/",
+      "destination": "/blog/lance-embutido-consorcio/",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-crescimento-exponencial-dos-consorcios-numeros-que-revelam-o-impacto-nos-ultimos-anos",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/o-crescimento-exponencial-dos-consorcios-numeros-que-revelam-o-impacto-nos-ultimos-anos/",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/blog",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/blog/",
+      "destination": "/blog/",
+      "statusCode": 301
+    }
+  ]
 }
