@@ -39,22 +39,22 @@ export function initBlogFilter(): void {
       const isSelected = btn.dataset.category === category;
       btn.setAttribute('aria-pressed', String(isSelected));
       if (isSelected) {
-        btn.classList.add('bg-[#1A3560]', 'text-white', 'border-[#1A3560]');
+        btn.classList.add('bg-[#165B3D]', 'text-white', 'border-[#165B3D]');
         btn.classList.remove(
           'bg-white',
-          'text-[#33445E]',
-          'border-slate-300',
-          'hover:border-[#1A3560]',
-          'hover:text-[#1A3560]',
+          'text-[#3D4045]',
+          'border-[#DBD5C9]',
+          'hover:border-[#141619]',
+          'hover:text-[#141619]',
         );
       } else {
-        btn.classList.remove('bg-[#1A3560]', 'text-white', 'border-[#1A3560]');
+        btn.classList.remove('bg-[#165B3D]', 'text-white', 'border-[#165B3D]');
         btn.classList.add(
           'bg-white',
-          'text-[#33445E]',
-          'border-slate-300',
-          'hover:border-[#1A3560]',
-          'hover:text-[#1A3560]',
+          'text-[#3D4045]',
+          'border-[#DBD5C9]',
+          'hover:border-[#141619]',
+          'hover:text-[#141619]',
         );
       }
     });

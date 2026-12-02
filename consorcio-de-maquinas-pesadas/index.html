@@ -194,56 +194,132 @@
         ]
       }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="bg-white text-[#102038] antialiased selection:bg-[#E8900C]/25 selection:text-[#102038]">
+  <body class="bg-[#F7F5F0] text-[#141619] antialiased selection:bg-[#165B3D]/20 selection:text-[#141619]">
     <a
       href="#conteudo-principal"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#1A3560] focus:text-white focus:px-4 focus:py-2 focus:rounded"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#165B3D] focus:text-white focus:px-4 focus:py-2 focus:rounded-[2px]"
     >
       Ir para o conteúdo principal
     </a>
 
-    <!-- TOP BAR -->
-    <header class="sticky top-0 z-30 bg-white border-b border-slate-200">
+    <!-- Barra de expediente editorial -->
+    <div class="hidden md:block bg-[#141619] text-[#EAE6DC] border-b border-[#2C3036]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-9 flex items-center justify-between text-xs tracking-wide">
+        <p class="tabular-nums">
+          Representante Autorizado Ademicon <span class="mx-2 text-[#63676E]">|</span> Rua Irmã Carolina, 135 · Belenzinho, São Paulo — SP
+        </p>
+        <p class="tabular-nums">
+          Seg. a Sex., 09h às 18h <span class="mx-2 text-[#63676E]">|</span>
+          <a href="tel:+5511991937930" class="text-white font-semibold hover:underline">(11) 99193-7930</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- TOP BAR EDITORIAL -->
+    <header class="sticky top-0 z-30 bg-[#F7F5F0]/95 backdrop-blur-xs border-b border-[#DBD5C9]">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 md:h-[72px] flex items-center justify-between gap-8">
-        <a href="/" class="font-display text-lg sm:text-xl font-bold tracking-tight text-[#1A3560] whitespace-nowrap shrink-0">
+        <!-- Zona 1: Wordmark em linha única -->
+        <a
+          href="/"
+          class="font-display text-lg sm:text-xl font-bold tracking-tight text-[#141619] whitespace-nowrap shrink-0"
+        >
           Consórcio Imóvel Sem Juros
         </a>
 
-        <nav aria-label="Navegação principal"
-          class="hidden lg:flex items-center gap-5 text-sm font-medium text-[#33445E]">
-          <a href="/consorcio-de-imovel/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Imóvel</a>
-          <a href="/consorcio-de-automovel/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Automóvel</a>
-          <a href="/consorcio-de-maquinas-pesadas/" aria-current="page" class="text-[#1A3560] font-semibold underline underline-offset-4 whitespace-nowrap shrink-0">Máquinas</a>
-          <a href="/como-funciona/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Como funciona</a>
-          <a href="/simulador/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Simulador</a>
-          <a href="/blog/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Blog</a>
-          <a href="/sobre/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Sobre</a>
+        <!-- Zona 2: Navegação limpa em linha única -->
+        <nav
+          aria-label="Navegação principal"
+          class="hidden lg:flex items-center gap-6 text-sm font-medium text-[#3D4045]"
+        >
+          <a
+            href="/consorcio-de-imovel/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Imóvel
+          </a>
+          <a
+            href="/consorcio-de-automovel/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Automóvel
+          </a>
+          <a
+            href="/consorcio-de-maquinas-pesadas/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Máquinas
+          </a>
+          <a
+            href="/como-funciona/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Como funciona
+          </a>
+          <a href="/simulador/" class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150">Simulador</a>
+          <a
+            href="/blog/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Blog
+          </a>
+          <a
+            href="/sobre/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Sobre
+          </a>
         </nav>
 
+        <!-- Zona 3: 1 ação primária (+ botão mobile em telas menores) -->
         <div class="flex items-center gap-3 shrink-0">
           <a
-            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
+            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
             target="_blank"
             rel="noopener noreferrer"
-            class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded transition-colors duration-150 whitespace-nowrap shrink-0"
+            class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded-[2px] transition-colors duration-150 whitespace-nowrap shrink-0"
           >
-            Simular PJ no WhatsApp
+            Simular no WhatsApp
           </a>
+
           <button
             id="mobile-menu-toggle"
             type="button"
             aria-expanded="false"
             aria-controls="mobile-nav"
             aria-label="Abrir menu de navegação"
-            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-slate-300 text-[#1A3560] cursor-pointer"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-[2px] border border-[#DBD5C9] bg-white text-[#141619] cursor-pointer"
           >
-            <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg
+              id="menu-icon-open"
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
               <line x1="4" y1="7" x2="20" y2="7" />
               <line x1="4" y1="12" x2="20" y2="12" />
               <line x1="4" y1="17" x2="20" y2="17" />
             </svg>
-            <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg
+              id="menu-icon-close"
+              class="w-5 h-5 hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
               <line x1="6" y1="6" x2="18" y2="18" />
               <line x1="18" y1="6" x2="6" y2="18" />
             </svg>
@@ -251,26 +327,59 @@
         </div>
       </div>
 
-      <nav id="mobile-nav" aria-label="Navegação mobile" hidden class="lg:hidden border-t border-slate-200 bg-white px-5 py-5">
-        <div class="flex flex-col gap-3 text-base font-medium text-[#102038]">
-          <a href="/consorcio-de-imovel/" class="py-2 border-b border-slate-100">Consórcio de Imóvel</a>
-          <a href="/consorcio-de-automovel/" class="py-2 border-b border-slate-100">Consórcio de Automóvel</a>
-          <a href="/consorcio-de-maquinas-pesadas/" aria-current="page" class="py-2 border-b border-slate-100 text-[#1A3560] font-semibold">Consórcio de Máquinas Pesadas</a>
-          <a href="/como-funciona/" class="py-2 border-b border-slate-100">Como funciona o consórcio</a>
-          <a href="/simulador/" class="py-2 border-b border-slate-100">Simulador de consórcio</a>
-          <a href="/blog/" class="py-2 border-b border-slate-100">Blog — Guias sobre consórcio</a>
-          <a href="/sobre/" class="py-2 border-b border-slate-100">Quem atende você</a>
-          <a href="/solicite-uma-proposta/" class="py-2 border-b border-slate-100">Solicitar simulação</a>
-          <a href="tel:+5511991937930" class="py-2 text-[#1A3560] font-semibold tabular-nums">Ligar: (11) 99193-7930</a>
+      <!-- Drawer mobile -->
+      <nav
+        id="mobile-nav"
+        aria-label="Navegação mobile"
+        hidden
+        class="lg:hidden border-t border-[#DBD5C9] bg-[#F7F5F0] px-5 py-5"
+      >
+        <div class="flex flex-col gap-2 text-base font-medium text-[#141619]">
+          <a href="/consorcio-de-imovel/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Imóvel
+          </a>
+          <a href="/consorcio-de-automovel/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Automóvel
+          </a>
+          <a href="/consorcio-de-maquinas-pesadas/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Máquinas Pesadas
+          </a>
+          <a href="/como-funciona/" class="py-2.5 border-b border-[#DBD5C9]">
+            Como funciona o consórcio
+          </a>
+          <a href="/simulador/" class="py-2.5 border-b border-[#DBD5C9]">Simulador de consórcio</a>
+          <a href="/blog/" class="py-2.5 border-b border-[#DBD5C9]">
+            Blog — Guias sobre consórcio
+          </a>
+          <a href="/sobre/" class="py-2.5 border-b border-[#DBD5C9]">
+            Quem atende você
+          </a>
+          <a href="/solicite-uma-proposta/" class="py-2.5 border-b border-[#DBD5C9]">
+            Solicitar proposta
+          </a>
+          <a
+            href="tel:+5511991937930"
+            class="py-2.5 text-[#141619] font-semibold tabular-nums"
+          >
+            Ligar: (11) 99193-7930
+          </a>
+          <a
+            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded-[2px]"
+          >
+            Simular pelo WhatsApp
+          </a>
         </div>
       </nav>
     </header>
 
     <main id="conteudo-principal">
       <!-- HERO B2B EM AZUL MARINHO ESCURO (PESO VISUAL DIFERENCIADO PARA PJ) -->
-      <section class="bg-[#1A3560] text-white pt-8 pb-16 lg:pt-12 lg:pb-20">
+      <section class="bg-[#141619] text-white pt-8 pb-16 lg:pt-12 lg:pb-20">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-          <nav aria-label="Caminho de navegação" class="mb-6 text-sm text-slate-300">
+          <nav aria-label="Caminho de navegação" class="mb-6 text-sm text-[#A8B0AC]">
             <ol class="flex items-center gap-2">
               <li><a href="/" class="hover:text-white hover:underline">Home</a></li>
               <li aria-hidden="true">/</li>
@@ -280,7 +389,7 @@
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div class="lg:col-span-7 flex flex-col justify-center">
-              <p class="text-sm font-medium text-[#F4B453] mb-3">
+              <p class="text-sm font-medium text-[#8EC9AD] mb-3">
                 Consórcio máquinas pesadas <span aria-hidden="true">·</span> Atendimento empresarial (CNPJ)
               </p>
 
@@ -288,7 +397,7 @@
                 Consórcio de máquinas pesadas em São Paulo — para construtoras e frotas empresariais
               </h1>
 
-              <p class="mt-6 text-lg text-slate-200 leading-relaxed max-w-2xl">
+              <p class="mt-6 text-lg text-[#D3D0C8] leading-relaxed max-w-2xl">
                 Repor ou ampliar frota de equipamentos com financiamento bancário compromete capital de giro da empresa e gera despesa financeira significativa. Com o consórcio de máquinas pesadas da Ademicon, a empresa adquire o equipamento à vista com a carta de crédito, sem juros — e mantém o fluxo de caixa para a operação.
               </p>
 
@@ -297,7 +406,7 @@
                   href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded transition-colors duration-150 whitespace-nowrap shrink-0"
+                  class="inline-flex items-center justify-center px-7 py-4 text-base font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded transition-colors duration-150 whitespace-nowrap shrink-0"
                 >
                   Simular para CNPJ no WhatsApp
                 </a>
@@ -311,7 +420,7 @@
             </div>
 
             <div class="lg:col-span-5 flex flex-col">
-              <figure class="flex-1 flex flex-col bg-[#102038] rounded-md overflow-hidden border border-white/15">
+              <figure class="flex-1 flex flex-col bg-[#141619] rounded-[2px] overflow-hidden border border-white/15">
                 <div class="relative flex-1 min-h-[260px] lg:min-h-0">
                   <img
                     src="/images/service-maquinas-pj.webp"
@@ -324,7 +433,7 @@
                     class="w-full h-full object-cover lg:absolute lg:inset-0"
                   />
                 </div>
-                <figcaption class="px-5 py-3.5 text-xs text-slate-300 border-t border-white/15">
+                <figcaption class="px-5 py-3.5 text-xs text-[#A8B0AC] border-t border-white/15">
                   Planejamento de compra de equipamentos para construtoras, transportadoras e agronegócio em SP e mais 7 estados.
                 </figcaption>
               </figure>
@@ -337,53 +446,53 @@
       <section aria-labelledby="h2-equipamentos" class="bg-white py-14 lg:py-20">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
           <div class="max-w-3xl">
-            <h2 id="h2-equipamentos" class="font-display text-3xl font-bold text-[#1A3560] leading-tight">
+            <h2 id="h2-equipamentos" class="font-display text-3xl font-bold text-[#141619] leading-tight">
               Para quais equipamentos o consórcio de máquinas pesadas serve?
             </h2>
-            <p class="mt-4 text-base text-[#33445E] leading-relaxed">
+            <p class="mt-4 text-base text-[#3D4045] leading-relaxed">
               A carta de crédito empresarial da Ademicon pode ser usada para adquirir máquinas da linha amarela, caminhões pesados, equipamentos de movimentação de carga e maquinário agrícola — novos ou seminovos conforme o regulamento do grupo.
             </p>
           </div>
 
           <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="p-7 rounded-md bg-[#F4F6F9] border border-slate-200">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+            <div class="p-7 rounded-[2px] bg-[#F7F5F0] border border-[#DBD5C9]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Construção civil e terraplanagem
               </h3>
-              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#33445E]">
-                <li class="pt-2 border-t border-slate-200">Retroescavadeira e escavadeira hidráulica</li>
-                <li class="pt-2 border-t border-slate-200">Pá carregadeira e minicarregadeira</li>
-                <li class="pt-2 border-t border-slate-200">Grua, guindaste e manipulador telescópico</li>
-                <li class="pt-2 border-t border-slate-200">Pavimentadora, rolo compactador e motoniveladora</li>
+              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#3D4045]">
+                <li class="pt-2 border-t border-[#DBD5C9]">Retroescavadeira e escavadeira hidráulica</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Pá carregadeira e minicarregadeira</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Grua, guindaste e manipulador telescópico</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Pavimentadora, rolo compactador e motoniveladora</li>
               </ul>
             </div>
 
-            <div class="p-7 rounded-md bg-[#F4F6F9] border border-slate-200">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+            <div class="p-7 rounded-[2px] bg-[#F7F5F0] border border-[#DBD5C9]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Transporte e logística pesada
               </h3>
-              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#33445E]">
-                <li class="pt-2 border-t border-slate-200">Caminhão basculante e caminhão trucado</li>
-                <li class="pt-2 border-t border-slate-200">Cavalo mecânico e caminhão 3/4</li>
-                <li class="pt-2 border-t border-slate-200">Carreta, semirreboque, bitrem e prancha</li>
-                <li class="pt-2 border-t border-slate-200">Empilhadeira industrial e caminhão munck</li>
+              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#3D4045]">
+                <li class="pt-2 border-t border-[#DBD5C9]">Caminhão basculante e caminhão trucado</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Cavalo mecânico e caminhão 3/4</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Carreta, semirreboque, bitrem e prancha</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Empilhadeira industrial e caminhão munck</li>
               </ul>
             </div>
 
-            <div class="p-7 rounded-md bg-[#F4F6F9] border border-slate-200">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+            <div class="p-7 rounded-[2px] bg-[#F7F5F0] border border-[#DBD5C9]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Agronegócio e linha agrícola
               </h3>
-              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#33445E]">
-                <li class="pt-2 border-t border-slate-200">Trator agrícola de médio e grande porte</li>
-                <li class="pt-2 border-t border-slate-200">Colheitadeira e pulverizador autopropelido</li>
-                <li class="pt-2 border-t border-slate-200">Plantadeira e implemento agrícola</li>
-                <li class="pt-2 border-t border-slate-200">Caminhão graneleiro e carreta agrícola</li>
+              <ul class="mt-4 space-y-2 text-sm sm:text-base text-[#3D4045]">
+                <li class="pt-2 border-t border-[#DBD5C9]">Trator agrícola de médio e grande porte</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Colheitadeira e pulverizador autopropelido</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Plantadeira e implemento agrícola</li>
+                <li class="pt-2 border-t border-[#DBD5C9]">Caminhão graneleiro e carreta agrícola</li>
               </ul>
             </div>
           </div>
 
-          <p class="mt-4 text-xs text-[#4C5D75]">
+          <p class="mt-4 text-xs text-[#63676E]">
             [CONFIRMAR com a Ademicon antes de publicar: lista exata de equipamentos novos/usados e limite de ano de fabricação aceito por categoria]
           </p>
 
@@ -392,7 +501,7 @@
               href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded"
+              class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded"
             >
               Confirmar equipamento e crédito PJ no WhatsApp
             </a>
@@ -401,16 +510,16 @@
       </section>
 
       <!-- 2. COMO FUNCIONA PARA CNPJ -->
-      <section aria-labelledby="h2-cnpj" class="bg-[#F4F6F9] border-t border-slate-200 py-14 lg:py-20">
+      <section aria-labelledby="h2-cnpj" class="bg-[#F7F5F0] border-t border-[#DBD5C9] py-14 lg:py-20">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div class="lg:col-span-5">
-              <h2 id="h2-cnpj" class="font-display text-3xl font-bold text-[#1A3560] leading-tight">
+              <h2 id="h2-cnpj" class="font-display text-3xl font-bold text-[#141619] leading-tight">
                 Como funciona o consórcio de máquinas pesadas para pessoa jurídica (CNPJ)?
               </h2>
             </div>
-            <div class="lg:col-span-7 space-y-4 text-base text-[#33445E] leading-relaxed">
-              <p class="text-[#102038] font-medium">
+            <div class="lg:col-span-7 space-y-4 text-base text-[#3D4045] leading-relaxed">
+              <p class="text-[#141619] font-medium">
                 A empresa contrata uma ou mais cotas diretamente no CNPJ, contabiliza as parcelas no planejamento financeiro e recebe a carta de crédito para faturar a máquina à vista quando contemplada.
               </p>
               <p>
@@ -419,7 +528,7 @@
               <p>
                 <strong>Contemplação e garantias:</strong> no momento do faturamento do equipamento, a Ademicon realiza análise cadastral da empresa e dos sócios e registra alienação fiduciária sobre a máquina adquirida (ou garantia complementar quando exigido pelo grupo).
               </p>
-              <p class="text-xs text-[#4C5D75]">
+              <p class="text-xs text-[#63676E]">
                 [CONFIRMAR com a Ademicon antes de publicar: tempo mínimo de abertura do CNPJ e critérios de faturamento na contemplação]
               </p>
               <div class="pt-3">
@@ -427,7 +536,7 @@
                   href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded"
+                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded"
                 >
                   Solicitar checklist PJ pelo WhatsApp
                 </a>
@@ -442,12 +551,12 @@
         <div class="max-w-7xl mx-auto px-5 sm:px-8 space-y-16">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div class="lg:col-span-5">
-              <h2 id="h2-frota-lance" class="font-display text-3xl font-bold text-[#1A3560] leading-tight">
+              <h2 id="h2-frota-lance" class="font-display text-3xl font-bold text-[#141619] leading-tight">
                 Lance ou sorteio: como alinhar a contemplação ao calendário da frota?
               </h2>
             </div>
-            <div class="lg:col-span-7 space-y-4 text-base text-[#33445E] leading-relaxed">
-              <p class="text-[#102038] font-medium">
+            <div class="lg:col-span-7 space-y-4 text-base text-[#3D4045] leading-relaxed">
+              <p class="text-[#141619] font-medium">
                 Empresas que renovam frota com previsibilidade não dependem apenas do sorteio: elas estruturam a entrada no grupo com planejamento de lance alinhado ao caixa de contratos, medições de obra ou safra.
               </p>
               <p>
@@ -461,7 +570,7 @@
                   href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#1A3560] hover:bg-[#23467A] rounded"
+                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#141619] hover:bg-[#165B3D] rounded"
                 >
                   Estruturar planejamento de frota no WhatsApp
                 </a>
@@ -469,17 +578,17 @@
             </div>
           </div>
 
-          <hr class="border-slate-200" />
+          <hr class="border-[#DBD5C9]" />
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div class="lg:col-span-6">
-              <h2 id="h2-economia-pj" class="font-display text-3xl font-bold text-[#1A3560] leading-tight">
+              <h2 id="h2-economia-pj" class="font-display text-3xl font-bold text-[#141619] leading-tight">
                 Quanto o consórcio economiza frente ao financiamento bancário de equipamentos?
               </h2>
-              <p class="mt-4 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-4 text-base text-[#3D4045] leading-relaxed">
                 Enquanto linhas bancárias e Finame/CDC somam juros compostos anuais, IOF, tarifas de cadastro e exigência de reciprocidade, o consórcio cobra apenas taxa de administração diluída ao longo do prazo — reduzindo o custo total de aquisição do ativo.
               </p>
-              <p class="mt-4 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-4 text-base text-[#3D4045] leading-relaxed">
                 Além da economia direta nos juros, a carta de crédito coloca o CNPJ na mesa do distribuidor com pagamento à vista, onde o desconto comercial sobre máquinas pesadas costuma cobrir boa parte do custo administrativo da cota.
               </p>
               <div class="mt-6">
@@ -487,33 +596,33 @@
                   href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded"
+                  class="inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded"
                 >
                   Receber comparativo de custo PJ no WhatsApp
                 </a>
               </div>
             </div>
 
-            <div class="lg:col-span-6 p-7 sm:p-8 bg-[#F4F6F9] rounded-md border border-slate-200">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+            <div class="lg:col-span-6 p-7 sm:p-8 bg-[#F7F5F0] rounded-[2px] border border-[#DBD5C9]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Parâmetros para confirmação da proposta PJ
               </h3>
-              <dl class="mt-5 divide-y divide-slate-200 text-sm">
+              <dl class="mt-5 divide-y divide-[#DBD5C9] text-sm">
                 <div class="py-3.5">
-                  <dt class="font-semibold text-[#102038]">Taxa de administração</dt>
-                  <dd class="mt-1 text-[#9D5E00] font-medium">
+                  <dt class="font-semibold text-[#141619]">Taxa de administração</dt>
+                  <dd class="mt-1 text-[#165B3D] font-medium">
                     [VOCÊ CONFIRMA: taxa de administração atual dos grupos de máquinas pesadas na Ademicon]
                   </dd>
                 </div>
                 <div class="py-3.5">
-                  <dt class="font-semibold text-[#102038]">Limites bancários da empresa</dt>
-                  <dd class="mt-1 text-[#33445E]">
+                  <dt class="font-semibold text-[#141619]">Limites bancários da empresa</dt>
+                  <dd class="mt-1 text-[#3D4045]">
                     Não consome o limite de capital de giro ou conta garantida da empresa nos bancos comerciais.
                   </dd>
                 </div>
                 <div class="py-3.5">
-                  <dt class="font-semibold text-[#102038]">Junção de cotas</dt>
-                  <dd class="mt-1 text-[#33445E]">
+                  <dt class="font-semibold text-[#141619]">Junção de cotas</dt>
+                  <dd class="mt-1 text-[#3D4045]">
                     Possibilidade de somar cartas no mesmo grupo para equipamentos acima de R$ 1 milhão, conforme regulamento.
                   </dd>
                 </div>
@@ -524,37 +633,37 @@
       </section>
 
       <!-- 5. PASSO A PASSO PJ -->
-      <section aria-labelledby="h2-passos-pj" class="bg-[#1A3560] text-white py-14 lg:py-20">
+      <section aria-labelledby="h2-passos-pj" class="bg-[#141619] text-white py-14 lg:py-20">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
           <div class="max-w-3xl">
             <h2 id="h2-passos-pj" class="font-display text-3xl font-bold text-white leading-tight">
               Qual é o passo a passo da simulação PJ até a entrega da máquina?
             </h2>
-            <p class="mt-4 text-base text-slate-200 leading-relaxed">
+            <p class="mt-4 text-base text-[#D3D0C8] leading-relaxed">
               Estruturamos a operação em quatro etapas claras para que a diretoria aprove o desembolso com total previsibilidade de caixa.
             </p>
           </div>
 
           <ol class="mt-10 grid grid-cols-1 md:grid-cols-4 gap-8">
             <li class="pt-5 border-t border-white/25">
-              <span class="font-display text-3xl font-bold text-[#F4B453] tabular-nums">01</span>
+              <span class="font-display text-3xl font-bold text-[#8EC9AD] tabular-nums">01</span>
               <h3 class="mt-2 font-display text-xl font-bold text-white">Simulação PJ</h3>
-              <p class="mt-2 text-sm text-slate-200 leading-relaxed">Levantamos o tipo de máquina, o valor de nota fiscal, o prazo desejado e o horizonte de entrada do equipamento na operação.</p>
+              <p class="mt-2 text-sm text-[#D3D0C8] leading-relaxed">Levantamos o tipo de máquina, o valor de nota fiscal, o prazo desejado e o horizonte de entrada do equipamento na operação.</p>
             </li>
             <li class="pt-5 border-t border-white/25">
-              <span class="font-display text-3xl font-bold text-[#F4B453] tabular-nums">02</span>
+              <span class="font-display text-3xl font-bold text-[#8EC9AD] tabular-nums">02</span>
               <h3 class="mt-2 font-display text-xl font-bold text-white">Contrato no CNPJ</h3>
-              <p class="mt-2 text-sm text-slate-200 leading-relaxed">Formalização da cota na Ademicon em nome da empresa com acompanhamento direto do consultor.</p>
+              <p class="mt-2 text-sm text-[#D3D0C8] leading-relaxed">Formalização da cota na Ademicon em nome da empresa com acompanhamento direto do consultor.</p>
             </li>
             <li class="pt-5 border-t border-white/25">
-              <span class="font-display text-3xl font-bold text-[#F4B453] tabular-nums">03</span>
+              <span class="font-display text-3xl font-bold text-[#8EC9AD] tabular-nums">03</span>
               <h3 class="mt-2 font-display text-xl font-bold text-white">Contemplação</h3>
-              <p class="mt-2 text-sm text-slate-200 leading-relaxed">Participação mensal nos sorteios e execução da estratégia de lance conforme a disponibilidade de caixa da empresa.</p>
+              <p class="mt-2 text-sm text-[#D3D0C8] leading-relaxed">Participação mensal nos sorteios e execução da estratégia de lance conforme a disponibilidade de caixa da empresa.</p>
             </li>
-            <li class="pt-5 border-t border-[#E8900C]">
-              <span class="font-display text-3xl font-bold text-[#F4B453] tabular-nums">04</span>
+            <li class="pt-5 border-t border-[#165B3D]">
+              <span class="font-display text-3xl font-bold text-[#8EC9AD] tabular-nums">04</span>
               <h3 class="mt-2 font-display text-xl font-bold text-white">Compra do equipamento</h3>
-              <p class="mt-2 text-sm text-slate-200 leading-relaxed">Você negocia à vista com o fabricante ou distribuidor escolhido e a Ademicon realiza o pagamento mediante nota fiscal.</p>
+              <p class="mt-2 text-sm text-[#D3D0C8] leading-relaxed">Você negocia à vista com o fabricante ou distribuidor escolhido e a Ademicon realiza o pagamento mediante nota fiscal.</p>
             </li>
           </ol>
 
@@ -563,7 +672,7 @@
               href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center px-6 py-3.5 text-base font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded"
+              class="inline-flex items-center justify-center px-6 py-3.5 text-base font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded"
             >
               Iniciar simulação PJ pelo WhatsApp
             </a>
@@ -572,65 +681,65 @@
       </section>
 
       <!-- FAQ PJ (4 PERGUNTAS) -->
-      <section aria-labelledby="h2-faq-pj" class="bg-[#F4F6F9] py-14 lg:py-20">
+      <section aria-labelledby="h2-faq-pj" class="bg-[#F7F5F0] py-14 lg:py-20">
         <div class="max-w-4xl mx-auto px-5 sm:px-8">
-          <h2 id="h2-faq-pj" class="font-display text-3xl font-bold text-[#1A3560]">
+          <h2 id="h2-faq-pj" class="font-display text-3xl font-bold text-[#141619]">
             Perguntas frequentes sobre consórcio de máquinas pesadas
           </h2>
 
-          <div class="mt-8 divide-y divide-slate-300/80 border-y border-slate-300/80">
+          <div class="mt-8 divide-y divide-[#DBD5C9] border-y border-[#DBD5C9]">
             <article class="py-6">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Empresa MEI pode fazer consórcio de máquinas pesadas?
               </h3>
-              <p class="mt-2.5 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-2.5 text-base text-[#3D4045] leading-relaxed">
                 Sim, o Microempreendedor Individual (MEI) pode contratar a cota desde que o CNPJ esteja ativo e que, no momento da contemplação, a empresa ou o titular comprove capacidade de pagamento e garantias compatíveis com o crédito.
-                <span class="block mt-1 text-xs text-[#4C5D75]">
+                <span class="block mt-1 text-xs text-[#63676E]">
                   [CONFIRMAR com a Ademicon antes de publicar: regras específicas de aprovação de crédito para MEI em cartas de alto valor]
                 </span>
               </p>
             </article>
 
             <article class="py-6">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Qual o valor mínimo e máximo de crédito para máquinas pesadas?
               </h3>
-              <p class="mt-2.5 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-2.5 text-base text-[#3D4045] leading-relaxed">
                 As faixas de crédito variam conforme os grupos abertos na Ademicon, com possibilidade de combinar múltiplas cotas no mesmo CNPJ para aquisições de maior porte.
-                <span class="block mt-1 text-xs font-medium text-[#9D5E00]">
+                <span class="block mt-1 text-xs font-medium text-[#165B3D]">
                   [VOCÊ PREENCHE: valores reais mínimo e máximo dos grupos Ademicon de máquinas pesadas]
                 </span>
               </p>
             </article>
 
             <article class="py-6">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 O consórcio de máquinas pesadas cobre implementos agrícolas?
               </h3>
-              <p class="mt-2.5 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-2.5 text-base text-[#3D4045] leading-relaxed">
                 A aquisição de implementos agrícolas acopláveis ou autopropelidos depende do enquadramento do grupo de pesados ou agro contratado na Ademicon.
-                <span class="block mt-1 text-xs font-medium text-[#9D5E00]">
+                <span class="block mt-1 text-xs font-medium text-[#165B3D]">
                   [VOCÊ CONFIRMA com a Ademicon: quais implementos agrícolas são aceitos e se exigem chassi/nota específica]
                 </span>
               </p>
             </article>
 
             <article class="py-6">
-              <h3 class="font-display text-xl font-bold text-[#1A3560]">
+              <h3 class="font-display text-xl font-bold text-[#141619]">
                 Posso usar a carta de crédito para comprar o equipamento de qualquer fornecedor?
               </h3>
-              <p class="mt-2.5 text-base text-[#33445E] leading-relaxed">
+              <p class="mt-2.5 text-base text-[#3D4045] leading-relaxed">
                 Sim, sua empresa tem liberdade total para comprar de qualquer montadora, concessionária, importadora ou revenda no Brasil, desde que haja emissão de nota fiscal idônea e o bem atenda aos requisitos de garantia do contrato.
               </p>
             </article>
           </div>
 
-          <div class="mt-10 p-7 bg-white rounded-md border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="mt-10 p-7 bg-white rounded-[2px] border border-[#DBD5C9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <p class="font-display text-xl font-bold text-[#1A3560]">
+              <p class="font-display text-xl font-bold text-[#141619]">
                 Precisa planejar a próxima escavadeira, caminhão ou trator no CNPJ sem passar por call center?
               </p>
-              <p class="mt-1 text-sm text-[#33445E]">
+              <p class="mt-1 text-sm text-[#3D4045]">
                 Fale direto com nosso consultor PJ em São Paulo pelo WhatsApp (11) 99193-7930 — avaliamos os grupos da Ademicon conforme o calendário da sua obra ou safra.
               </p>
             </div>
@@ -638,7 +747,7 @@
               href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded whitespace-nowrap shrink-0"
+              class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded whitespace-nowrap shrink-0"
             >
               Falar com consultor PJ
             </a>
@@ -647,65 +756,153 @@
       </section>
     </main>
 
-    <!-- RODAPÉ -->
-    <footer class="bg-[#0F213D] text-slate-300 border-t border-white/10">
+    <!-- RODAPÉ INSTITUCIONAL -->
+    <footer class="bg-[#141619] text-[#D3D0C8]">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+          <!-- Identidade e endereço exato do Google Business Profile -->
           <div class="md:col-span-5">
-            <p class="font-display text-xl font-bold text-white">Consórcio Imóvel Sem Juros</p>
-            <p class="mt-2 text-sm text-slate-300">Representante autorizado da Ademicon em São Paulo.</p>
-            <address class="mt-4 not-italic text-sm text-slate-200 leading-relaxed">
+            <p class="font-display text-xl font-bold text-white">
+              Consórcio Imóvel Sem Juros
+            </p>
+            <p class="mt-2 text-sm text-[#A8B0AC]">
+              Representante autorizado da Ademicon em São Paulo.
+            </p>
+            <address class="mt-4 not-italic text-sm text-[#EAE6DC] leading-relaxed">
               Rua Irmã Carolina, 135 - Belenzinho - CEP: 03058-040 - São Paulo - SP
             </address>
             <p class="mt-2 text-sm">
               Telefone e WhatsApp:
-              <a href="tel:+5511991937930" class="font-semibold text-white hover:underline tabular-nums ml-1">(11) 99193-7930</a>
+              <a
+                href="tel:+5511991937930"
+                class="font-semibold text-white hover:underline tabular-nums ml-1"
+              >
+                (11) 99193-7930
+              </a>
             </p>
             <p class="mt-1.5 text-sm">
               E-mail:
               <a href="mailto:comercial@sismailing.com.br" class="font-semibold text-white hover:underline ml-1">comercial@sismailing.com.br</a>
             </p>
-            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">
+            <p class="mt-1.5 text-xs text-[#A8B0AC] leading-relaxed">
               Horário: 09h às 18h, na Web 24 horas com nosso Agente Virtual.
             </p>
           </div>
 
+          <!-- Links com âncoras descritivas -->
           <div class="md:col-span-4">
-            <h2 class="font-sans text-sm font-semibold text-white">Páginas do site</h2>
+            <h2 class="editorial-kicker text-[#A8B0AC]">
+              Modalidades e atendimento
+            </h2>
             <ul class="mt-4 space-y-2.5 text-sm">
-              <li><a href="/" class="hover:text-white hover:underline">Página inicial — Consórcio Ademicon em São Paulo</a></li>
-              <li><a href="/consorcio-de-imovel/" class="hover:text-white hover:underline">Consórcio de imóvel da Ademicon</a></li>
-              <li><a href="/consorcio-de-automovel/" class="hover:text-white hover:underline">Consórcio de automóvel sem juros</a></li>
-              <li><a href="/consorcio-de-maquinas-pesadas/" class="hover:text-white hover:underline">Consórcio de máquinas pesadas em CNPJ</a></li>
-              <li><a href="/como-funciona/" class="hover:text-white hover:underline">Como funciona o consórcio</a></li>
+              <li>
+                <a href="/consorcio-de-imovel/" class="hover:text-white hover:underline">
+                  Consórcio de imóvel da Ademicon
+                </a>
+              </li>
+              <li>
+                <a href="/consorcio-de-automovel/" class="hover:text-white hover:underline">
+                  Consórcio de automóvel sem juros
+                </a>
+              </li>
+              <li>
+                <a href="/consorcio-de-maquinas-pesadas/" class="hover:text-white hover:underline">
+                  Consórcio de máquinas pesadas em CNPJ
+                </a>
+              </li>
+              <li>
+                <a href="/como-funciona/" class="hover:text-white hover:underline">
+                  Como funciona o consórcio
+                </a>
+              </li>
               <li><a href="/simulador/" class="hover:text-white hover:underline">Simulador de consórcio sem juros</a></li>
-              <li><a href="/blog/" class="hover:text-white hover:underline">Blog — Guias sobre consórcio</a></li>
-              <li><a href="/sobre/" class="hover:text-white hover:underline">Quem atende você</a></li>
-              <li><a href="/solicite-uma-proposta/" class="hover:text-white hover:underline">Solicitar proposta de consórcio</a></li>
+              <li>
+                <a href="/blog/" class="hover:text-white hover:underline">
+                  Blog — Guias sobre consórcio
+                </a>
+              </li>
+              <li>
+                <a href="/sobre/" class="hover:text-white hover:underline">
+                  Quem atende você (Sobre)
+                </a>
+              </li>
+              <li>
+                <a href="/solicite-uma-proposta/" class="hover:text-white hover:underline">
+                  Solicitar proposta de consórcio
+                </a>
+              </li>
             </ul>
           </div>
 
+          <!-- Canais oficiais e botão de Fonte Preferencial do Google -->
           <div class="md:col-span-3 flex flex-col justify-between gap-6">
             <div>
-              <h2 class="font-sans text-sm font-semibold text-white">Canais oficiais</h2>
+              <h2 class="editorial-kicker text-[#A8B0AC]">
+                Canais oficiais
+              </h2>
               <ul class="mt-4 space-y-2.5 text-sm">
-                <li><a href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">WhatsApp PJ de simulação</a></li>
-                <li><a href="https://www.instagram.com/consorcionacionalvip" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">Instagram (@consorcionacionalvip)</a></li>
-                <li><a href="https://web.facebook.com/consorcionacionalvip" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">Facebook (Consórcio Nacional VIP)</a></li>
+                <li>
+                  <a
+                    href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    WhatsApp de simulação
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/consorcionacionalvip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    Instagram (@consorcionacionalvip)
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://web.facebook.com/consorcionacionalvip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    Facebook (Consórcio Nacional VIP)
+                  </a>
+                </li>
               </ul>
             </div>
+
+            <!-- Botão de fonte preferencial do Google -->
             <div>
               <a
                 href="https://www.google.com/preferences/source?q=consorcioimovelsemjuros.com.br"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2.5 px-3.5 py-2.5 text-xs font-medium text-white bg-white/10 hover:bg-white/15 border border-white/20 rounded transition-colors duration-150"
+                class="inline-flex items-center gap-2.5 px-3.5 py-2.5 text-xs font-medium text-white bg-[#1D2024] hover:bg-[#2C3036] border border-[#3D4045] rounded-[2px] transition-colors duration-150"
               >
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53Z" />
-                  <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09Z" />
-                  <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62Z" />
-                  <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23Z" />
+                <svg
+                  class="w-4 h-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53Z"
+                  />
+                  <path
+                    fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09Z"
+                  />
+                  <path
+                    fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62Z"
+                  />
+                  <path
+                    fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23Z"
+                  />
                 </svg>
                 <span>Adicione como fonte preferencial no Google</span>
               </a>
@@ -713,9 +910,10 @@
           </div>
         </div>
 
-        <div class="mt-10 pt-8 border-t border-white/10 space-y-3 text-xs text-slate-400 leading-relaxed">
+        <!-- Aviso legal BACEN (Lei 11.795/2008) -->
+        <div class="mt-10 pt-8 border-t border-[#2C3036] space-y-3 text-xs text-[#A8B0AC] leading-relaxed">
           <p>
-            <strong>Aviso regulatório (Lei nº 11.795/2008):</strong> O sistema de consórcios é regulado e fiscalizado pelo Banco Central do Brasil (BACEN). As cotas empresariais são administradas pela Ademicon Administradora de Consórcios S.A., sem promessa de data fixa de contemplação.
+            <strong>Aviso regulatório (Lei nº 11.795/2008):</strong> O sistema de consórcios é regulado e fiscalizado pelo Banco Central do Brasil (BACEN). As cotas ofertadas são administradas pela Ademicon Administradora de Consórcios S.A., por meio de representante autorizado em São Paulo. Não há garantia ou promessa de data fixa de contemplação: o sorteio nas assembleias mensais é aleatório e a contemplação por lance depende da oferta vencedora e do saldo do grupo. Taxa de administração, fundo de reserva, seguro e critérios de reajuste anual constam no regulamento de cada grupo.
           </p>
           <div class="flex flex-wrap items-center justify-between gap-4">
             <p>© 2026 Consórcio Imóvel Sem Juros. Todos os direitos reservados.</p>
@@ -728,18 +926,16 @@
       </div>
     </footer>
 
+    <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
     <a
-      href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio%20de%20m%C3%A1quinas%20pesadas%20para%20pessoa%20jur%C3%ADdica"
+      href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Simular consórcio de máquinas pesadas PJ pelo WhatsApp (11) 99193-7930"
-      class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 h-11 px-4 rounded-full bg-[#E8900C] hover:bg-[#D17F06] text-[#102038] font-semibold text-sm shadow-md border border-[#102038]/15 transition-colors duration-150 whitespace-nowrap"
+      aria-label="Simular consórcio pelo WhatsApp (11) 99193-7930"
+      class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 h-11 px-4 rounded-[2px] bg-[#165B3D] hover:bg-[#10462E] text-white font-semibold text-sm border border-[#141619] transition-colors duration-150 whitespace-nowrap"
     >
-      <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.03 2C6.51 2 2.02 6.48 2.02 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.45 1.33-2 1.41-.51.08-1.17.11-1.88-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.41-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43Z" />
-      </svg>
-      <span class="hidden sm:inline">Simular PJ no WhatsApp</span>
-      <span class="sm:hidden">WhatsApp PJ</span>
+      <span class="hidden sm:inline">WhatsApp · Simular</span>
+      <span class="sm:hidden">WhatsApp</span>
     </a>
 
     <script type="module" src="/src/main.ts"></script>

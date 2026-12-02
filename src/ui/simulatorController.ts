@@ -77,8 +77,8 @@ export function initSimulator(): void {
       btn.textContent = formatBrlCompact(amount);
       btn.setAttribute('aria-pressed', String(isSelected));
       btn.className = isSelected
-        ? 'px-3 py-1.5 text-sm font-semibold rounded border border-[#1A3560] bg-[#1A3560] text-white whitespace-nowrap shrink-0 tabular-nums cursor-pointer'
-        : 'px-3 py-1.5 text-sm font-medium rounded border border-slate-300 bg-white text-[#102038] hover:border-[#1A3560] whitespace-nowrap shrink-0 tabular-nums cursor-pointer';
+        ? 'px-3 py-1.5 text-sm font-semibold rounded-[2px] border border-[#165B3D] bg-[#165B3D] text-white whitespace-nowrap shrink-0 tabular-nums cursor-pointer'
+        : 'px-3 py-1.5 text-sm font-medium rounded-[2px] border border-[#DBD5C9] bg-white text-[#141619] hover:border-[#141619] whitespace-nowrap shrink-0 tabular-nums cursor-pointer';
       btn.addEventListener('click', () => {
         currentCredit = amount;
         creditSlider.value = String(amount);
@@ -98,8 +98,8 @@ export function initSimulator(): void {
       const isActive = btn.dataset.simModality === modality;
       btn.setAttribute('aria-pressed', String(isActive));
       btn.className = isActive
-        ? 'px-4 py-2.5 text-sm font-semibold rounded-md bg-[#1A3560] text-white whitespace-nowrap shrink-0 cursor-pointer'
-        : 'px-4 py-2.5 text-sm font-medium rounded-md text-[#33445E] hover:text-[#102038] whitespace-nowrap shrink-0 cursor-pointer';
+        ? 'px-4 py-2.5 text-sm font-semibold rounded-[2px] bg-[#141619] text-white whitespace-nowrap shrink-0 cursor-pointer'
+        : 'px-4 py-2.5 text-sm font-medium rounded-[2px] text-[#3D4045] hover:text-[#141619] whitespace-nowrap shrink-0 cursor-pointer';
     });
 
     creditSlider.min = String(config.minCredit);

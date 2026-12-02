@@ -31,8 +31,8 @@ export function initCoverageMap(): void {
       const isActive = btn.dataset.stateTrigger === code;
       btn.setAttribute('aria-pressed', String(isActive));
       btn.className = isActive
-        ? 'px-3.5 py-2 text-sm font-semibold rounded border border-[#1A3560] bg-[#1A3560] text-white whitespace-nowrap shrink-0 cursor-pointer'
-        : 'px-3.5 py-2 text-sm font-medium rounded border border-slate-300 bg-white text-[#102038] hover:border-[#1A3560] whitespace-nowrap shrink-0 cursor-pointer';
+        ? 'px-3.5 py-2 text-sm font-semibold rounded-[2px] border border-[#165B3D] bg-[#165B3D] text-white whitespace-nowrap shrink-0 cursor-pointer'
+        : 'px-3.5 py-2 text-sm font-medium rounded-[2px] border border-[#DBD5C9] bg-white text-[#141619] hover:border-[#141619] whitespace-nowrap shrink-0 cursor-pointer';
     });
 
     svgStates.forEach((shape) => {

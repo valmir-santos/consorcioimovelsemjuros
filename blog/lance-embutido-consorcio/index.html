@@ -177,39 +177,96 @@
         ]
       }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="bg-white text-[#102038] antialiased selection:bg-[#E8900C]/20 selection:text-[#102038]">
+  <body class="bg-[#F7F5F0] text-[#141619] antialiased selection:bg-[#165B3D]/20 selection:text-[#141619]">
     <a
       href="#conteudo-principal"
-      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#1A3560] focus:text-white focus:px-4 focus:py-2 focus:rounded"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-[#165B3D] focus:text-white focus:px-4 focus:py-2 focus:rounded-[2px]"
     >
       Ir para o conteúdo principal
     </a>
 
-    <!-- TOP BAR -->
-    <header class="sticky top-0 z-30 bg-white border-b border-slate-200">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 md:h-[72px] flex items-center justify-between gap-6">
-        <a href="/" class="font-display text-lg sm:text-xl font-bold tracking-tight text-[#1A3560] whitespace-nowrap shrink-0">
+    <!-- Barra de expediente editorial -->
+    <div class="hidden md:block bg-[#141619] text-[#EAE6DC] border-b border-[#2C3036]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-9 flex items-center justify-between text-xs tracking-wide">
+        <p class="tabular-nums">
+          Representante Autorizado Ademicon <span class="mx-2 text-[#63676E]">|</span> Rua Irmã Carolina, 135 · Belenzinho, São Paulo — SP
+        </p>
+        <p class="tabular-nums">
+          Seg. a Sex., 09h às 18h <span class="mx-2 text-[#63676E]">|</span>
+          <a href="tel:+5511991937930" class="text-white font-semibold hover:underline">(11) 99193-7930</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- TOP BAR EDITORIAL -->
+    <header class="sticky top-0 z-30 bg-[#F7F5F0]/95 backdrop-blur-xs border-b border-[#DBD5C9]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 md:h-[72px] flex items-center justify-between gap-8">
+        <!-- Zona 1: Wordmark em linha única -->
+        <a
+          href="/"
+          class="font-display text-lg sm:text-xl font-bold tracking-tight text-[#141619] whitespace-nowrap shrink-0"
+        >
           Consórcio Imóvel Sem Juros
         </a>
 
-        <nav aria-label="Navegação principal"
-          class="hidden lg:flex items-center gap-5 text-sm font-medium text-[#33445E]">
-          <a href="/consorcio-de-imovel/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Imóvel</a>
-          <a href="/consorcio-de-automovel/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Automóvel</a>
-          <a href="/consorcio-de-maquinas-pesadas/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Máquinas</a>
-          <a href="/como-funciona/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Como funciona</a>
-          <a href="/simulador/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Simulador</a>
-          <a href="/blog/" aria-current="page" class="text-[#1A3560] font-semibold underline underline-offset-4 whitespace-nowrap shrink-0">Blog</a>
-          <a href="/sobre/" class="hover:text-[#1A3560] underline-offset-4 hover:underline whitespace-nowrap shrink-0">Sobre</a>
+        <!-- Zona 2: Navegação limpa em linha única -->
+        <nav
+          aria-label="Navegação principal"
+          class="hidden lg:flex items-center gap-6 text-sm font-medium text-[#3D4045]"
+        >
+          <a
+            href="/consorcio-de-imovel/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Imóvel
+          </a>
+          <a
+            href="/consorcio-de-automovel/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Automóvel
+          </a>
+          <a
+            href="/consorcio-de-maquinas-pesadas/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Máquinas
+          </a>
+          <a
+            href="/como-funciona/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Como funciona
+          </a>
+          <a href="/simulador/" class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150">Simulador</a>
+          <a
+            href="/blog/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Blog
+          </a>
+          <a
+            href="/sobre/"
+            class="hover:text-[#165B3D] underline-offset-4 hover:underline whitespace-nowrap shrink-0 transition-colors duration-150"
+          >
+            Sobre
+          </a>
         </nav>
 
+        <!-- Zona 3: 1 ação primária (+ botão mobile em telas menores) -->
         <div class="flex items-center gap-3 shrink-0">
           <a
-            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20li%20o%20artigo%20sobre%20lance%20embutido%20e%20quero%20simular%20cons%C3%B3rcio%20de%20im%C3%B3vel%20da%20Ademicon"
+            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
             target="_blank"
             rel="noopener noreferrer"
-            class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded transition-colors duration-150 whitespace-nowrap shrink-0"
+            class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded-[2px] transition-colors duration-150 whitespace-nowrap shrink-0"
           >
             Simular no WhatsApp
           </a>
@@ -220,14 +277,32 @@
             aria-expanded="false"
             aria-controls="mobile-nav"
             aria-label="Abrir menu de navegação"
-            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-slate-300 text-[#1A3560] cursor-pointer"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-[2px] border border-[#DBD5C9] bg-white text-[#141619] cursor-pointer"
           >
-            <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg
+              id="menu-icon-open"
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
               <line x1="4" y1="7" x2="20" y2="7" />
               <line x1="4" y1="12" x2="20" y2="12" />
               <line x1="4" y1="17" x2="20" y2="17" />
             </svg>
-            <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <svg
+              id="menu-icon-close"
+              class="w-5 h-5 hidden"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
               <line x1="6" y1="6" x2="18" y2="18" />
               <line x1="18" y1="6" x2="6" y2="18" />
             </svg>
@@ -235,49 +310,82 @@
         </div>
       </div>
 
-      <nav id="mobile-nav" aria-label="Navegação mobile" hidden class="lg:hidden border-t border-slate-200 bg-white px-5 py-5">
-        <div class="flex flex-col gap-3 text-base font-medium text-[#102038]">
-          <a href="/consorcio-de-imovel/" class="py-2 border-b border-slate-100">Consórcio de Imóvel</a>
-          <a href="/consorcio-de-automovel/" class="py-2 border-b border-slate-100">Consórcio de Automóvel</a>
-          <a href="/consorcio-de-maquinas-pesadas/" class="py-2 border-b border-slate-100">Consórcio de Máquinas Pesadas</a>
-          <a href="/como-funciona/" class="py-2 border-b border-slate-100">Como funciona o consórcio</a>
-          <a href="/simulador/" class="py-2 border-b border-slate-100">Simulador de consórcio</a>
-          <a href="/blog/" aria-current="page" class="py-2 border-b border-slate-100 text-[#1A3560] font-semibold">Blog — Guias sobre consórcio</a>
-          <a href="/sobre/" class="py-2 border-b border-slate-100">Quem atende você</a>
-          <a href="/solicite-uma-proposta/" class="py-2 border-b border-slate-100">Solicitar simulação</a>
-          <a href="tel:+5511991937930" class="py-2 text-[#1A3560] font-semibold tabular-nums">Ligar: (11) 99193-7930</a>
+      <!-- Drawer mobile -->
+      <nav
+        id="mobile-nav"
+        aria-label="Navegação mobile"
+        hidden
+        class="lg:hidden border-t border-[#DBD5C9] bg-[#F7F5F0] px-5 py-5"
+      >
+        <div class="flex flex-col gap-2 text-base font-medium text-[#141619]">
+          <a href="/consorcio-de-imovel/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Imóvel
+          </a>
+          <a href="/consorcio-de-automovel/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Automóvel
+          </a>
+          <a href="/consorcio-de-maquinas-pesadas/" class="py-2.5 border-b border-[#DBD5C9]">
+            Consórcio de Máquinas Pesadas
+          </a>
+          <a href="/como-funciona/" class="py-2.5 border-b border-[#DBD5C9]">
+            Como funciona o consórcio
+          </a>
+          <a href="/simulador/" class="py-2.5 border-b border-[#DBD5C9]">Simulador de consórcio</a>
+          <a href="/blog/" class="py-2.5 border-b border-[#DBD5C9]">
+            Blog — Guias sobre consórcio
+          </a>
+          <a href="/sobre/" class="py-2.5 border-b border-[#DBD5C9]">
+            Quem atende você
+          </a>
+          <a href="/solicite-uma-proposta/" class="py-2.5 border-b border-[#DBD5C9]">
+            Solicitar proposta
+          </a>
+          <a
+            href="tel:+5511991937930"
+            class="py-2.5 text-[#141619] font-semibold tabular-nums"
+          >
+            Ligar: (11) 99193-7930
+          </a>
+          <a
+            href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-2 inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded-[2px]"
+          >
+            Simular pelo WhatsApp
+          </a>
         </div>
       </nav>
     </header>
 
     <main id="conteudo-principal">
       <!-- CABEÇALHO -->
-      <section class="bg-[#F4F6F9] border-b border-slate-200 pt-8 pb-12 lg:pt-12 lg:pb-14">
+      <section class="bg-[#F7F5F0] border-b border-[#DBD5C9] pt-8 pb-12 lg:pt-12 lg:pb-14">
         <div class="max-w-7xl mx-auto px-5 sm:px-8">
-          <nav aria-label="Caminho de navegação" class="mb-6 text-sm text-[#4C5D75]">
+          <nav aria-label="Caminho de navegação" class="mb-6 text-sm text-[#63676E]">
             <ol class="flex flex-wrap items-center gap-2">
-              <li><a href="/" class="hover:text-[#1A3560] hover:underline">Home</a></li>
+              <li><a href="/" class="hover:text-[#141619] hover:underline">Home</a></li>
               <li aria-hidden="true">/</li>
               <li><a href="/simulador/" class="hover:text-white hover:underline">Simulador de consórcio sem juros</a></li>
-              <li><a href="/blog/" class="hover:text-[#1A3560] hover:underline">Blog</a></li>
+              <li><a href="/blog/" class="hover:text-[#141619] hover:underline">Blog</a></li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" class="font-medium text-[#1A3560]">Lance embutido no consórcio</li>
+              <li aria-current="page" class="font-medium text-[#141619]">Lance embutido no consórcio</li>
             </ol>
           </nav>
 
           <div class="max-w-4xl">
-            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#9D5E00] mb-3">
+            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#165B3D] mb-3">
               Consórcio de Imóvel · A regra · Leitura de 6 min
             </p>
-            <h1 class="font-display text-[#1A3560] font-bold tracking-tight leading-[1.12] text-[clamp(2rem,3.6vw,3.1rem)]">
+            <h1 class="font-display text-[#141619] font-bold tracking-tight leading-[1.12] text-[clamp(2rem,3.6vw,3.1rem)]">
               Lance embutido no consórcio: o que é e quando usar
             </h1>
-            <p class="mt-6 text-lg sm:text-xl text-[#102038] leading-relaxed font-medium">
+            <p class="mt-6 text-lg sm:text-xl text-[#141619] leading-relaxed font-medium">
               Lance embutido é um tipo de lance em que o valor ofertado vem de dentro do próprio crédito — você não precisa ter o dinheiro em mãos para ofertar.
             </p>
 
-            <div class="mt-6 pt-5 border-t border-slate-300/80 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#4C5D75]">
-              <span>Por <strong class="text-[#102038]">[VOCÊ PREENCHE: nome do autor]</strong></span>
+            <div class="mt-6 pt-5 border-t border-[#DBD5C9] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#63676E]">
+              <span>Por <strong class="text-[#141619]">[VOCÊ PREENCHE: nome do autor]</strong></span>
               <span>Publicado em <time datetime="2026-12-01">01/12/2026</time></span>
               <span>Atualizado em <time datetime="2026-12-01">01/12/2026</time></span>
               <span>Base legal: Lei nº 11.795/2008</span>
@@ -289,41 +397,41 @@
       <!-- CORPO + SIDEBAR -->
       <section class="bg-white py-12 lg:py-16">
         <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          <article class="lg:col-span-8 max-w-[68ch] space-y-12 text-base text-[#33445E] leading-[1.78]">
+          <article class="lg:col-span-8 max-w-[68ch] space-y-12 text-base text-[#3D4045] leading-[1.78]">
             <!-- H2 1 -->
             <section id="diferenca-lances" class="scroll-mt-24 space-y-4">
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#1A3560] leading-tight">
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
                 Qual a diferença entre lance livre, lance fixo e lance embutido?
               </h2>
-              <p class="text-[#102038] font-medium">
+              <p class="text-[#141619] font-medium">
                 No lance livre vence quem oferta o maior percentual do crédito com recursos próprios; no lance fixo vence quem acerta o percentual pré-definido no regulamento e ganha o desempate; no lance embutido você desconta parte da própria carta de crédito para compor a oferta.
               </p>
               <p>
                 As três modalidades concorrem na assembleia geral ordinária mensal da administradora, obedecendo ao regulamento do grupo e às normas da Lei nº 11.795/2008. Na Ademicon, um mesmo participante pode inclusive combinar lance embutido com recursos próprios ou FGTS, desde que o regulamento da cota autorize.
               </p>
 
-              <div class="overflow-x-auto border border-slate-200 rounded-md">
+              <div class="overflow-x-auto border border-[#DBD5C9] rounded-[2px]">
                 <table class="w-full text-left border-collapse text-sm">
                   <thead>
-                    <tr class="bg-[#F4F6F9] border-b border-slate-200 text-[#1A3560]">
+                    <tr class="bg-[#F7F5F0] border-b border-[#DBD5C9] text-[#141619]">
                       <th scope="col" class="py-3 px-4 font-semibold">Modalidade</th>
                       <th scope="col" class="py-3 px-4 font-semibold">De onde sai o dinheiro</th>
                       <th scope="col" class="py-3 px-4 font-semibold">Quem vence na assembleia</th>
                     </tr>
                   </thead>
-                  <tbody class="divide-y divide-slate-200">
+                  <tbody class="divide-y divide-[#DBD5C9]">
                     <tr>
-                      <td class="py-3.5 px-4 font-semibold text-[#102038]">Lance livre</td>
+                      <td class="py-3.5 px-4 font-semibold text-[#141619]">Lance livre</td>
                       <td class="py-3.5 px-4">Recursos próprios em conta ou saldo do FGTS (em imóvel residencial).</td>
                       <td class="py-3.5 px-4">O maior percentual ofertado sobre o valor do crédito naquela assembleia.</td>
                     </tr>
                     <tr>
-                      <td class="py-3.5 px-4 font-semibold text-[#102038]">Lance fixo</td>
+                      <td class="py-3.5 px-4 font-semibold text-[#141619]">Lance fixo</td>
                       <td class="py-3.5 px-4">Percentual fechado pelo contrato do grupo (recursos próprios ou embutido, se previsto).</td>
                       <td class="py-3.5 px-4">Sorteio ou critério de aproximação da pedra-chave entre quem ofertou o percentual fixo.</td>
                     </tr>
                     <tr>
-                      <td class="py-3.5 px-4 font-semibold text-[#102038]">Lance embutido</td>
+                      <td class="py-3.5 px-4 font-semibold text-[#141619]">Lance embutido</td>
                       <td class="py-3.5 px-4">Abatido diretamente da própria carta de crédito após a contemplação.</td>
                       <td class="py-3.5 px-4">Concorre dentro da regra do lance livre ou fixo conforme o contrato da Ademicon.</td>
                     </tr>
@@ -331,17 +439,17 @@
                 </table>
               </div>
 
-              <p class="text-xs text-[#4C5D75] bg-[#F4F6F9] border border-slate-200 rounded p-4">
+              <p class="text-xs text-[#63676E] bg-[#F7F5F0] border border-[#DBD5C9] rounded p-4">
                 [CONFIRMAR com a Ademicon / BACEN antes de publicar: limite máximo de percentual de lance embutido e percentuais vigentes de lance fixo nos grupos atuais de imóvel]
               </p>
             </section>
 
             <!-- H2 2 -->
-            <section id="quando-usar" class="scroll-mt-24 space-y-4 pt-4 border-t border-slate-200">
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#1A3560] leading-tight">
+            <section id="quando-usar" class="scroll-mt-24 space-y-4 pt-4 border-t border-[#DBD5C9]">
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
                 Quando vale a pena usar o lance embutido em vez do lance livre?
               </h2>
-              <p class="text-[#102038] font-medium">
+              <p class="text-[#141619] font-medium">
                 O lance embutido vale a pena quando você quer acelerar a contemplação sem descapitalizar sua reserva financeira — ou quando contrata deliberadamente uma carta maior já contando com o desconto do embutido.
               </p>
               <p>
@@ -352,41 +460,41 @@
               </p>
               <p>
                 Se você ainda está entendendo a estrutura completa dos grupos imobiliários, leia antes o
-                <a href="/blog/consorcio-de-imovel-como-funciona/" class="font-semibold text-[#1A3560] underline underline-offset-2">
+                <a href="/blog/consorcio-de-imovel-como-funciona/" class="font-semibold text-[#141619] underline underline-offset-2">
                   guia completo de como funciona o consórcio de imóvel
                 </a>.
               </p>
             </section>
 
             <!-- H2 3 -->
-            <section id="como-calcular" class="scroll-mt-24 space-y-4 pt-4 border-t border-slate-200">
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#1A3560] leading-tight">
+            <section id="como-calcular" class="scroll-mt-24 space-y-4 pt-4 border-t border-[#DBD5C9]">
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
                 Como calcular o percentual do lance embutido na prática?
               </h2>
-              <p class="text-[#102038] font-medium">
+              <p class="text-[#141619] font-medium">
                 O percentual do lance incide sobre o valor total do plano — crédito mais taxa de administração e fundo de reserva, conforme o contrato — e o valor ofertado como embutido é descontado diretamente da carta de crédito liberada.
               </p>
               <p>
                 Veja um exemplo ilustrativo de planejamento. Suponha que você precisa de aproximadamente R$ 320 mil líquidos para comprar um apartamento e o regulamento do grupo permite até 20% de lance embutido (percentual ilustrativo —
-                <strong class="text-[#102038]">[CONFIRMAR com a Ademicon / BACEN antes de publicar: teto exato de embutido nos grupos atuais]</strong>).
+                <strong class="text-[#141619]">[CONFIRMAR com a Ademicon / BACEN antes de publicar: teto exato de embutido nos grupos atuais]</strong>).
               </p>
               <p>
                 Se você contratar uma cota de R$ 400 mil e ofertar 20% de lance embutido (R$ 80 mil) — sem tirar dinheiro do bolso — e vencer a assembleia, o saldo líquido liberado na carta de crédito fica próximo de R$ 320 mil. Os R$ 80 mil quitam antecipadamente parcelas do seu plano (reduzindo o prazo ou o valor das parcelas restantes, conforme sua escolha contratual).
               </p>
               <p>
                 Repare no detalhe que muita gente ignora: a taxa de administração e o fundo de reserva continuam calculados sobre a cota original de R$ 400 mil, não sobre os R$ 320 mil líquidos. É por isso que sempre fazemos a conta exata no papel antes de fechar o contrato — confira as opções em nossa página de
-                <a href="/consorcio-de-imovel/" class="font-semibold text-[#1A3560] underline underline-offset-2">
+                <a href="/consorcio-de-imovel/" class="font-semibold text-[#141619] underline underline-offset-2">
                   consórcio de imóvel em São Paulo com consultor dedicado
                 </a>.
               </p>
             </section>
 
             <!-- H2 4 -->
-            <section id="se-nao-vencer" class="scroll-mt-24 space-y-4 pt-4 border-t border-slate-200">
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#1A3560] leading-tight">
+            <section id="se-nao-vencer" class="scroll-mt-24 space-y-4 pt-4 border-t border-[#DBD5C9]">
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
                 O que acontece se o meu lance embutido não for o maior da assembleia?
               </h2>
-              <p class="text-[#102038] font-medium">
+              <p class="text-[#141619] font-medium">
                 Se o seu lance não vencer a assembleia geral ordinária, nada é descontado da sua carta de crédito e nenhum valor é cobrado — sua oferta simplesmente não é efetivada e você pode repetir ou ajustar o lance no mês seguinte.
               </p>
               <p>
@@ -394,25 +502,25 @@
               </p>
               <p>
                 Para aumentar a previsibilidade sem desperdiçar ofertas, acompanhamos o histórico recente dos lances vencedores do seu grupo na Ademicon antes de registrar o lance do mês. E se você quer saber o que ocorre caso passe vários meses sem contemplação, leia o artigo
-                <a href="/blog/nao-contemplado-consorcio/" class="font-semibold text-[#1A3560] underline underline-offset-2">
+                <a href="/blog/nao-contemplado-consorcio/" class="font-semibold text-[#141619] underline underline-offset-2">
                   não fui contemplado no consórcio: o que acontece?
                 </a>.
               </p>
             </section>
 
             <!-- CTA INTERNO -->
-            <div class="bg-[#F4F6F9] border border-slate-200 rounded-md p-6 sm:p-7">
-              <p class="font-display text-xl font-bold text-[#1A3560]">
+            <div class="bg-[#F7F5F0] border border-[#DBD5C9] rounded-[2px] p-6 sm:p-7">
+              <p class="font-display text-xl font-bold text-[#141619]">
                 Quer ver o histórico real de lances de um grupo de imóvel da Ademicon?
               </p>
-              <p class="mt-2 text-sm text-[#33445E]">
+              <p class="mt-2 text-sm text-[#3D4045]">
                 Me diga o valor líquido de imóvel que você precisa e se tem FGTS disponível. Eu calculo qual carta contratar considerando o lance embutido sem distorcer seu orçamento.
               </p>
               <a
                 href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20quero%20simular%20uma%20estrat%C3%A9gia%20de%20lance%20embutido%20no%20cons%C3%B3rcio%20de%20im%C3%B3vel%20da%20Ademicon"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-4 inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded transition-colors duration-150"
+                class="mt-4 inline-flex items-center justify-center px-5 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded transition-colors duration-150"
               >
                 Calcular estratégia de lance no WhatsApp
               </a>
@@ -421,55 +529,55 @@
 
           <!-- SIDEBAR -->
           <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
-            <nav aria-label="Sumário deste artigo" class="bg-[#F4F6F9] border border-slate-200 rounded-md p-6">
-              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#4C5D75]">Neste artigo</p>
-              <ol class="mt-4 space-y-2.5 text-sm text-[#33445E]">
-                <li><a href="#diferenca-lances" class="hover:text-[#1A3560] hover:underline">1. Lance livre, fixo e embutido</a></li>
-                <li><a href="#quando-usar" class="hover:text-[#1A3560] hover:underline">2. Quando usar o embutido</a></li>
-                <li><a href="#como-calcular" class="hover:text-[#1A3560] hover:underline">3. Como calcular o percentual</a></li>
-                <li><a href="#se-nao-vencer" class="hover:text-[#1A3560] hover:underline">4. Se o lance não vencer</a></li>
+            <nav aria-label="Sumário deste artigo" class="bg-[#F7F5F0] border border-[#DBD5C9] rounded-[2px] p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#63676E]">Neste artigo</p>
+              <ol class="mt-4 space-y-2.5 text-sm text-[#3D4045]">
+                <li><a href="#diferenca-lances" class="hover:text-[#141619] hover:underline">1. Lance livre, fixo e embutido</a></li>
+                <li><a href="#quando-usar" class="hover:text-[#141619] hover:underline">2. Quando usar o embutido</a></li>
+                <li><a href="#como-calcular" class="hover:text-[#141619] hover:underline">3. Como calcular o percentual</a></li>
+                <li><a href="#se-nao-vencer" class="hover:text-[#141619] hover:underline">4. Se o lance não vencer</a></li>
               </ol>
             </nav>
 
-            <nav aria-label="Cluster Consórcio de Imóvel" class="bg-white border border-slate-200 rounded-md p-6">
-              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#9D5E00]">Cluster Imóvel</p>
-              <ul class="mt-4 space-y-3 text-sm text-[#33445E]">
+            <nav aria-label="Cluster Consórcio de Imóvel" class="bg-white border border-[#DBD5C9] rounded-[2px] p-6">
+              <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#165B3D]">Cluster Imóvel</p>
+              <ul class="mt-4 space-y-3 text-sm text-[#3D4045]">
                 <li>
-                  <a href="/blog/consorcio-de-imovel-como-funciona/" class="font-semibold text-[#1A3560] hover:underline">
+                  <a href="/blog/consorcio-de-imovel-como-funciona/" class="font-semibold text-[#141619] hover:underline">
                     Pilar: Consórcio de imóvel: como funciona, quando vale e quanto custa
                   </a>
                 </li>
                 <li>
-                  <a href="/blog/nao-contemplado-consorcio/" class="hover:text-[#1A3560] hover:underline">
+                  <a href="/blog/nao-contemplado-consorcio/" class="hover:text-[#141619] hover:underline">
                     Não fui contemplado no consórcio: o que acontece?
                   </a>
                 </li>
                 <li>
-                  <a href="/blog/consorcio-ou-financiamento-imovel/" class="hover:text-[#1A3560] hover:underline">
+                  <a href="/blog/consorcio-ou-financiamento-imovel/" class="hover:text-[#141619] hover:underline">
                     Consórcio ou financiamento de imóvel: qual serve para você
                   </a>
                 </li>
-                <li class="pt-2 border-t border-slate-200">
-                  <a href="/consorcio-de-imovel/" class="font-semibold text-[#1A3560] hover:underline">
+                <li class="pt-2 border-t border-[#DBD5C9]">
+                  <a href="/consorcio-de-imovel/" class="font-semibold text-[#141619] hover:underline">
                     Simular Consórcio de Imóvel em SP →
                   </a>
                 </li>
               </ul>
             </nav>
 
-            <div class="bg-[#1A3560] text-white rounded-md p-6">
+            <div class="bg-[#141619] text-white rounded-[2px] p-6">
               <p class="text-xs font-semibold uppercase tracking-[0.14em] text-[#F5B041]">Consultoria direta</p>
               <p class="mt-2 font-display text-xl font-bold leading-snug">
                 Quer saber qual lance vence no grupo antes de contratar?
               </p>
-              <p class="mt-3 text-sm text-slate-200 leading-relaxed">
+              <p class="mt-3 text-sm text-[#D3D0C8] leading-relaxed">
                 Envie o valor desejado no WhatsApp. Mostro grupos com histórico compatível com a sua capacidade de lance.
               </p>
               <a
                 href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20quero%20saber%20a%20m%C3%A9dia%20de%20lance%20dos%20grupos%20de%20im%C3%B3vel%20da%20Ademicon"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="mt-5 w-full inline-flex items-center justify-center px-4 py-3 text-sm font-semibold text-[#102038] bg-[#E8900C] hover:bg-[#D17F06] rounded transition-colors duration-150"
+                class="mt-5 w-full inline-flex items-center justify-center px-4 py-3 text-sm font-semibold text-white bg-[#165B3D] hover:bg-[#10462E] rounded transition-colors duration-150"
               >
                 Falar no WhatsApp (11) 99193-7930
               </a>
@@ -479,71 +587,164 @@
       </section>
     </main>
 
-    <!-- RODAPÉ -->
-    <footer class="bg-[#0F213D] text-slate-300 border-t border-white/10">
+    <!-- RODAPÉ INSTITUCIONAL -->
+    <footer class="bg-[#141619] text-[#D3D0C8]">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
         <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+          <!-- Identidade e endereço exato do Google Business Profile -->
           <div class="md:col-span-5">
-            <p class="font-display text-xl font-bold text-white">Consórcio Imóvel Sem Juros</p>
-            <p class="mt-2 text-sm text-slate-300">Representante autorizado da Ademicon em São Paulo.</p>
-            <address class="mt-4 not-italic text-sm text-slate-200 leading-relaxed">
+            <p class="font-display text-xl font-bold text-white">
+              Consórcio Imóvel Sem Juros
+            </p>
+            <p class="mt-2 text-sm text-[#A8B0AC]">
+              Representante autorizado da Ademicon em São Paulo.
+            </p>
+            <address class="mt-4 not-italic text-sm text-[#EAE6DC] leading-relaxed">
               Rua Irmã Carolina, 135 - Belenzinho - CEP: 03058-040 - São Paulo - SP
             </address>
             <p class="mt-2 text-sm">
               Telefone e WhatsApp:
-              <a href="tel:+5511991937930" class="font-semibold text-white hover:underline tabular-nums ml-1">(11) 99193-7930</a>
+              <a
+                href="tel:+5511991937930"
+                class="font-semibold text-white hover:underline tabular-nums ml-1"
+              >
+                (11) 99193-7930
+              </a>
             </p>
             <p class="mt-1.5 text-sm">
               E-mail:
               <a href="mailto:comercial@sismailing.com.br" class="font-semibold text-white hover:underline ml-1">comercial@sismailing.com.br</a>
             </p>
-            <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">
+            <p class="mt-1.5 text-xs text-[#A8B0AC] leading-relaxed">
               Horário: 09h às 18h, na Web 24 horas com nosso Agente Virtual.
             </p>
           </div>
+
+          <!-- Links com âncoras descritivas -->
           <div class="md:col-span-4">
-            <h2 class="font-sans text-sm font-semibold text-white">Páginas do site</h2>
+            <h2 class="editorial-kicker text-[#A8B0AC]">
+              Modalidades e atendimento
+            </h2>
             <ul class="mt-4 space-y-2.5 text-sm">
-              <li><a href="/" class="hover:text-white hover:underline">Página inicial — Consórcio Ademicon em São Paulo</a></li>
-              <li><a href="/consorcio-de-imovel/" class="hover:text-white hover:underline">Consórcio de imóvel da Ademicon</a></li>
-              <li><a href="/consorcio-de-automovel/" class="hover:text-white hover:underline">Consórcio de automóvel sem juros</a></li>
-              <li><a href="/consorcio-de-maquinas-pesadas/" class="hover:text-white hover:underline">Consórcio de máquinas pesadas em CNPJ</a></li>
-              <li><a href="/como-funciona/" class="hover:text-white hover:underline">Como funciona o consórcio</a></li>
-              <li><a href="/blog/" class="hover:text-white hover:underline">Blog — Guias sobre consórcio</a></li>
-              <li><a href="/sobre/" class="hover:text-white hover:underline">Quem atende você</a></li>
-              <li><a href="/solicite-uma-proposta/" class="hover:text-white hover:underline">Solicitar proposta de consórcio</a></li>
+              <li>
+                <a href="/consorcio-de-imovel/" class="hover:text-white hover:underline">
+                  Consórcio de imóvel da Ademicon
+                </a>
+              </li>
+              <li>
+                <a href="/consorcio-de-automovel/" class="hover:text-white hover:underline">
+                  Consórcio de automóvel sem juros
+                </a>
+              </li>
+              <li>
+                <a href="/consorcio-de-maquinas-pesadas/" class="hover:text-white hover:underline">
+                  Consórcio de máquinas pesadas em CNPJ
+                </a>
+              </li>
+              <li>
+                <a href="/como-funciona/" class="hover:text-white hover:underline">
+                  Como funciona o consórcio
+                </a>
+              </li>
+              <li><a href="/simulador/" class="hover:text-white hover:underline">Simulador de consórcio sem juros</a></li>
+              <li>
+                <a href="/blog/" class="hover:text-white hover:underline">
+                  Blog — Guias sobre consórcio
+                </a>
+              </li>
+              <li>
+                <a href="/sobre/" class="hover:text-white hover:underline">
+                  Quem atende você (Sobre)
+                </a>
+              </li>
+              <li>
+                <a href="/solicite-uma-proposta/" class="hover:text-white hover:underline">
+                  Solicitar proposta de consórcio
+                </a>
+              </li>
             </ul>
           </div>
+
+          <!-- Canais oficiais e botão de Fonte Preferencial do Google -->
           <div class="md:col-span-3 flex flex-col justify-between gap-6">
             <div>
-              <h2 class="font-sans text-sm font-semibold text-white">Canais oficiais</h2>
+              <h2 class="editorial-kicker text-[#A8B0AC]">
+                Canais oficiais
+              </h2>
               <ul class="mt-4 space-y-2.5 text-sm">
-                <li><a href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">WhatsApp de simulação</a></li>
-                <li><a href="https://www.instagram.com/consorcionacionalvip" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">Instagram (@consorcionacionalvip)</a></li>
-                <li><a href="https://web.facebook.com/consorcionacionalvip" target="_blank" rel="noopener noreferrer" class="hover:text-white hover:underline">Facebook (Consórcio Nacional VIP)</a></li>
+                <li>
+                  <a
+                    href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    WhatsApp de simulação
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/consorcionacionalvip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    Instagram (@consorcionacionalvip)
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://web.facebook.com/consorcionacionalvip"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="hover:text-white hover:underline"
+                  >
+                    Facebook (Consórcio Nacional VIP)
+                  </a>
+                </li>
               </ul>
             </div>
+
+            <!-- Botão de fonte preferencial do Google -->
             <div>
               <a
                 href="https://www.google.com/preferences/source?q=consorcioimovelsemjuros.com.br"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2.5 px-3.5 py-2.5 text-xs font-medium text-white bg-white/10 hover:bg-white/15 border border-white/20 rounded transition-colors duration-150"
+                class="inline-flex items-center gap-2.5 px-3.5 py-2.5 text-xs font-medium text-white bg-[#1D2024] hover:bg-[#2C3036] border border-[#3D4045] rounded-[2px] transition-colors duration-150"
               >
-                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53Z" />
-                  <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09Z" />
-                  <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62Z" />
-                  <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23Z" />
+                <svg
+                  class="w-4 h-4 shrink-0"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#EA4335"
+                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53Z"
+                  />
+                  <path
+                    fill="#4285F4"
+                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09Z"
+                  />
+                  <path
+                    fill="#FBBC05"
+                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62Z"
+                  />
+                  <path
+                    fill="#34A853"
+                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23Z"
+                  />
                 </svg>
                 <span>Adicione como fonte preferencial no Google</span>
               </a>
             </div>
           </div>
         </div>
-        <div class="mt-10 pt-8 border-t border-white/10 space-y-3 text-xs text-slate-400 leading-relaxed">
+
+        <!-- Aviso legal BACEN (Lei 11.795/2008) -->
+        <div class="mt-10 pt-8 border-t border-[#2C3036] space-y-3 text-xs text-[#A8B0AC] leading-relaxed">
           <p>
-            <strong>Aviso regulatório (Lei nº 11.795/2008):</strong> O sistema de consórcios é regulado e fiscalizado pelo Banco Central do Brasil (BACEN). As cotas ofertadas são administradas pela Ademicon Administradora de Consórcios S.A., por meio de representante autorizado em São Paulo. Não há garantia de data fixa de contemplação: o sorteio é aleatório e o lance depende da oferta vencedora e do saldo do grupo.
+            <strong>Aviso regulatório (Lei nº 11.795/2008):</strong> O sistema de consórcios é regulado e fiscalizado pelo Banco Central do Brasil (BACEN). As cotas ofertadas são administradas pela Ademicon Administradora de Consórcios S.A., por meio de representante autorizado em São Paulo. Não há garantia ou promessa de data fixa de contemplação: o sorteio nas assembleias mensais é aleatório e a contemplação por lance depende da oferta vencedora e do saldo do grupo. Taxa de administração, fundo de reserva, seguro e critérios de reajuste anual constam no regulamento de cada grupo.
           </p>
           <div class="flex flex-wrap items-center justify-between gap-4">
             <p>© 2026 Consórcio Imóvel Sem Juros. Todos os direitos reservados.</p>
@@ -556,18 +757,15 @@
       </div>
     </footer>
 
-    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <!-- BOTÃO FLUTUANTE DE WHATSAPP -->
     <a
-      href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20li%20sobre%20lance%20embutido%20e%20quero%20simular%20cons%C3%B3rcio%20de%20im%C3%B3vel"
+      href="https://wa.me/5511991937930?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20simula%C3%A7%C3%A3o%20de%20cons%C3%B3rcio"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Simular consórcio pelo WhatsApp (11) 99193-7930"
-      class="lg:hidden fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 h-11 px-4 rounded-full bg-[#E8900C] hover:bg-[#D17F06] text-[#102038] font-semibold text-sm shadow-md border border-[#102038]/15 transition-colors duration-150 whitespace-nowrap"
+      class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 inline-flex items-center gap-2 h-11 px-4 rounded-[2px] bg-[#165B3D] hover:bg-[#10462E] text-white font-semibold text-sm border border-[#141619] transition-colors duration-150 whitespace-nowrap"
     >
-      <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.03 2C6.51 2 2.02 6.48 2.02 12c0 1.77.46 3.5 1.34 5.02L2 22l5.12-1.34A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2Zm5.84 14.12c-.25.7-1.45 1.33-2 1.41-.51.08-1.17.11-1.88-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5-4.37-5.15-4.57-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.53-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.41-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.35.08.13.08.73-.17 1.43Z" />
-      </svg>
-      <span class="hidden sm:inline">Simular no WhatsApp</span>
+      <span class="hidden sm:inline">WhatsApp · Simular</span>
       <span class="sm:hidden">WhatsApp</span>
     </a>
 
