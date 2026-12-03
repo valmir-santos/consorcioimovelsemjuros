@@ -19,6 +19,10 @@ const ALL_PAGES = [
   'blog/lance-embutido-consorcio/index.html',
   'blog/nao-contemplado-consorcio/index.html',
   'blog/consorcio-ou-financiamento-imovel/index.html',
+  'blog/consorcio-de-automovel-como-funciona/index.html',
+  'blog/como-dar-lance-consorcio-automovel/index.html',
+  'blog/consorcio-de-maquinas-pesadas-cnpj/index.html',
+  'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
   'politica-de-privacidade/index.html',
   'termos-de-uso/index.html',
 ];
@@ -28,6 +32,10 @@ const BLOG_ARTICLES = [
   'blog/lance-embutido-consorcio/index.html',
   'blog/nao-contemplado-consorcio/index.html',
   'blog/consorcio-ou-financiamento-imovel/index.html',
+  'blog/consorcio-de-automovel-como-funciona/index.html',
+  'blog/como-dar-lance-consorcio-automovel/index.html',
+  'blog/consorcio-de-maquinas-pesadas-cnpj/index.html',
+  'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
 ];
 
 const FAQ_PAGES = [

@@ -9,9 +9,14 @@
 | `/blog/consorcio-ou-financiamento-imovel/` | Apoio | `escrito` | consórcio ou financiamento imóvel |
 | `/blog/fgts-consorcio-imovel/` | Apoio (T2) | `planejado` | fgts consórcio imóvel |
 
-## Cluster 2 — Consórcio de Automóvel (T3)
+## Cluster 2 — Consórcio de Automóvel
 | Slug | Tipo | Status | Palavra-alvo |
 |---|---|---|---|
-| `/blog/consorcio-de-automovel-como-funciona/` | Pilar (T3) | `planejado` | como funciona consórcio de automóvel |
-| `/blog/consorcio-de-carro-ou-financiamento/` | Apoio (T3) | `planejado` | consórcio de carro ou financiamento |
-| `/blog/como-dar-lance-consorcio-automovel/` | Apoio (T3) | `planejado` | como dar lance no consórcio de carro |
+| `/blog/consorcio-de-automovel-como-funciona/` | Pilar | `escrito` | como funciona consórcio de automóvel |
+| `/blog/como-dar-lance-consorcio-automovel/` | Apoio | `escrito` | como dar lance no consórcio de automóvel |
+
+## Cluster 3 — Consórcio de Máquinas Pesadas (PJ)
+| Slug | Tipo | Status | Palavra-alvo |
+|---|---|---|---|
+| `/blog/consorcio-de-maquinas-pesadas-cnpj/` | Pilar | `escrito` | consórcio de máquinas pesadas no CNPJ |
+| `/blog/consorcio-ou-financiamento-caminhoes-maquinas/` | Apoio | `escrito` | consórcio ou financiamento de caminhões e máquinas |

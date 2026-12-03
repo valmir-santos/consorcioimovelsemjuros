@@ -18,16 +18,19 @@ test('isValidBlogCategory accepts known categories and rejects arbitrary strings
   assert.equal(isValidBlogCategory(''), false);
 });
 
-test('filterArticlesByCategory returns pillar and 3 cluster articles for todos and imovel', () => {
+test('filterArticlesByCategory returns pillar and cluster articles by category', () => {
   const all = filterArticlesByCategory(CLUSTER_ARTICLES, 'todos');
-  assert.equal(all.length, 4);
-  assert.equal(all.filter((a) => a.isPillar).length, 1);
+  assert.equal(all.length, 8);
+  assert.equal(all.filter((a) => a.isPillar).length, 3);
 
   const imovel = filterArticlesByCategory(CLUSTER_ARTICLES, 'imovel');
   assert.equal(imovel.length, 4);
 
   const auto = filterArticlesByCategory(CLUSTER_ARTICLES, 'automovel');
-  assert.equal(auto.length, 0);
+  assert.equal(auto.length, 2);
+
+  const maquinas = filterArticlesByCategory(CLUSTER_ARTICLES, 'maquinas');
+  assert.equal(maquinas.length, 2);
 });
 
 test('empty categories provide valid service page redirect metadata and accurate counts', () => {
@@ -46,7 +49,7 @@ test('empty categories provide valid service page redirect metadata and accurate
     '4 artigos publicados em Imóvel',
   );
   assert.equal(
-    formatArticleCountLabel(0, 'automovel'),
-    'Nenhum artigo publicado ainda em Automóvel',
+    formatArticleCountLabel(0, 'como-funciona'),
+    'Nenhum artigo publicado ainda em Como Funciona',
   );
 });

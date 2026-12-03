@@ -86,6 +86,26 @@ export const CLUSTER_ARTICLES: BlogArticleItem[] = [
     category: 'imovel',
     isPillar: false,
   },
+  {
+    slug: 'consorcio-de-automovel-como-funciona',
+    category: 'automovel',
+    isPillar: true,
+  },
+  {
+    slug: 'como-dar-lance-consorcio-automovel',
+    category: 'automovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-de-maquinas-pesadas-cnpj',
+    category: 'maquinas',
+    isPillar: true,
+  },
+  {
+    slug: 'consorcio-ou-financiamento-caminhoes-maquinas',
+    category: 'maquinas',
+    isPillar: false,
+  },
 ];
 
 export function isValidBlogCategory(value: string): value is BlogCategoryId {

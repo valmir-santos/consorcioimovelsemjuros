@@ -60,6 +60,22 @@ export default defineConfig(() => {
             __dirname,
             'blog/consorcio-ou-financiamento-imovel/index.html',
           ),
+          blogAutomovelComoFunciona: path.resolve(
+            __dirname,
+            'blog/consorcio-de-automovel-como-funciona/index.html',
+          ),
+          blogAutomovelLance: path.resolve(
+            __dirname,
+            'blog/como-dar-lance-consorcio-automovel/index.html',
+          ),
+          blogMaquinasCnpj: path.resolve(
+            __dirname,
+            'blog/consorcio-de-maquinas-pesadas-cnpj/index.html',
+          ),
+          blogMaquinasComparacao: path.resolve(
+            __dirname,
+            'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
+          ),
           simulador: path.resolve(__dirname, 'simulador/index.html'),
           politicaPrivacidade: path.resolve(
             __dirname,
