@@ -98,9 +98,9 @@ export const COVERED_STATES: CoveredState[] = [
   {
     code: 'SP',
     name: 'São Paulo',
-    serviceMode: 'Presencial no Belenzinho e online',
+    serviceMode: 'Presencial no Tatuapé e online',
     detail:
-      'Sede na Rua Irmã Carolina, 135 (Belenzinho). Atendimento consultivo presencial na capital, Grande São Paulo e interior.',
+      'Sede na Rua Monte Serrat, 295 (Tatuapé). Atendimento consultivo presencial na capital, Grande São Paulo e interior.',
   },
   {
     code: 'RJ',

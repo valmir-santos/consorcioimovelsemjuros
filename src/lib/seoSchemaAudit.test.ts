@@ -62,10 +62,10 @@ test('Checklist 1 & 2: Every page has exact LocalBusiness+FinancialService and s
     assert.equal(lb.telephone, '+55-11-99193-7930', `${rel} phone mismatch`);
 
     const addr = lb.address as Record<string, string>;
-    assert.equal(addr.streetAddress, 'Rua Irmã Carolina, 135');
+    assert.equal(addr.streetAddress, 'Rua Monte Serrat, 295');
     assert.equal(addr.addressLocality, 'São Paulo');
     assert.equal(addr.addressRegion, 'SP');
-    assert.equal(addr.postalCode, '03058-040');
+    assert.equal(addr.postalCode, '03312-000');
     assert.equal(addr.addressCountry, 'BR');
 
     const geo = lb.geo as Record<string, number>;
@@ -186,7 +186,7 @@ test('Checklist 7, 8, 9, 10, 14, 15: Canonicals, unique meta descriptions, uniqu
 
     assert.ok(
       html.includes(
-        'Rua Irmã Carolina, 135 - Belenzinho - CEP: 03058-040 - São Paulo - SP',
+        'Rua Monte Serrat, 295 - Tatuapé, São Paulo - SP, 03312-000',
       ),
       `${rel} missing exact NAP address`,
     );
