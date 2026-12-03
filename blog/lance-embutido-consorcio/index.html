@@ -177,6 +177,39 @@
         ]
       }
     </script>
+    <!-- Entidade: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O lance embutido exige dinheiro próprio para ofertar na assembleia?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não necessariamente. No lance embutido, o consorciado utiliza parte da própria carta de crédito como lance, reduzindo o valor líquido liberado para compra do bem."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso combinar lance embutido com FGTS ou recursos próprios?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, conforme o regulamento de cada grupo na Ademicon, é possível compor o percentual de lance somando lance embutido, reserva própria ou saldo de FGTS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Se meu lance não vencer a assembleia, perco o valor ofertado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O lance só é efetivado se você for contemplado naquela assembleia; caso contrário, nenhum valor é descontado da sua cota ou da sua reserva."
+            }
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -541,6 +574,77 @@
                 Calcular estratégia de lance no WhatsApp
               </a>
             </div>
+
+            <section id="duvidas-comuns" aria-labelledby="titulo-duvidas-comuns" class="scroll-mt-24 space-y-5 pt-6 border-t border-[#DBD5C9]">
+              <h2 id="titulo-duvidas-comuns" class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
+                Dúvidas comuns sobre este tema
+              </h2>
+              <div class="space-y-3">
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-1"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>O lance embutido exige dinheiro próprio para ofertar na assembleia?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-1"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>Não necessariamente. No lance embutido, o consorciado utiliza parte da própria carta de crédito como lance, reduzindo o valor líquido liberado para compra do bem.</p>
+                  </div>
+                </div>
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-2"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>Posso combinar lance embutido com FGTS ou recursos próprios?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-2"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>Sim, conforme o regulamento de cada grupo na Ademicon, é possível compor o percentual de lance somando lance embutido, reserva própria ou saldo de FGTS.</p>
+                  </div>
+                </div>
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-3"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>Se meu lance não vencer a assembleia, perco o valor ofertado?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-3"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>Não. O lance só é efetivado se você for contemplado naquela assembleia; caso contrário, nenhum valor é descontado da sua cota ou da sua reserva.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
           </article>
 
           <!-- SIDEBAR -->

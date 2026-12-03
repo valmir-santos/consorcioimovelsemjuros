@@ -5,6 +5,7 @@ import { initSimulator } from './ui/simulatorController';
 import { initCoverageMap } from './ui/coverageMapController';
 import { initContactForm } from './ui/contactFormController';
 import { initBlogFilter } from './ui/blogFilterController';
+import { initFaqAccordion } from './ui/faqController';
 
 declare global {
   interface Window {
@@ -44,6 +45,7 @@ function bootstrap(): void {
   initCoverageMap();
   initContactForm();
   initBlogFilter();
+  initFaqAccordion();
   initAnalyticsEvents();
 }
 

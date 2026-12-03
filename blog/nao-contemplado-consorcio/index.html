@@ -177,6 +177,39 @@
         ]
       }
     </script>
+    <!-- Entidade: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Por que ainda não fui contemplado no consórcio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A contemplação depende do sorteio mensal aleatório ou de um lance superior aos demais participantes do grupo naquela assembleia, além do saldo disponível no fundo comum."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O que posso fazer para aumentar minhas chances de contemplação?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode analisar o histórico de lances vencedores do grupo com seu consultor, usar o lance embutido previsto em contrato ou compor lance com saldo do FGTS no caso de imóvel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Posso desistir ou transferir a cota se mudar de planos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim, o regulamento do grupo prevê regras para transferência de cota a terceiros (mediante aprovação cadastral) ou devolução dos valores pagos conforme a Lei nº 11.795/2008."
+            }
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -510,6 +543,77 @@
                 Avaliar grupos abertos no WhatsApp
               </a>
             </div>
+
+            <section id="duvidas-comuns" aria-labelledby="titulo-duvidas-comuns" class="scroll-mt-24 space-y-5 pt-6 border-t border-[#DBD5C9]">
+              <h2 id="titulo-duvidas-comuns" class="font-display text-2xl sm:text-3xl font-bold text-[#141619] leading-tight">
+                Dúvidas comuns sobre este tema
+              </h2>
+              <div class="space-y-3">
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-1"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>Por que ainda não fui contemplado no consórcio?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-1"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>A contemplação depende do sorteio mensal aleatório ou de um lance superior aos demais participantes do grupo naquela assembleia, além do saldo disponível no fundo comum.</p>
+                  </div>
+                </div>
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-2"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>O que posso fazer para aumentar minhas chances de contemplação?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-2"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>Você pode analisar o histórico de lances vencedores do grupo com seu consultor, usar o lance embutido previsto em contrato ou compor lance com saldo do FGTS no caso de imóvel.</p>
+                  </div>
+                </div>
+                <div class="border border-[#DBD5C9] bg-[#F7F5F0]">
+                  <h3 class="text-base font-semibold text-[#141619]">
+                    <button
+                      type="button"
+                      data-faq-toggle
+                      aria-expanded="false"
+                      aria-controls="blog-faq-panel-3"
+                      class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-[#EFECE4] transition-colors duration-150 cursor-pointer"
+                    >
+                      <span>Posso desistir ou transferir a cota se mudar de planos?</span>
+                      <span aria-hidden="true" class="text-[#165B3D] font-mono text-lg leading-none shrink-0">+</span>
+                    </button>
+                  </h3>
+                  <div
+                    id="blog-faq-panel-3"
+                    hidden
+                    class="px-5 pb-4 pt-1 text-sm text-[#3D4045] leading-relaxed border-t border-[#DBD5C9] bg-white"
+                  >
+                    <p>Sim, o regulamento do grupo prevê regras para transferência de cota a terceiros (mediante aprovação cadastral) ou devolução dos valores pagos conforme a Lei nº 11.795/2008.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
           </article>
 
           <!-- SIDEBAR -->
