@@ -228,3 +228,28 @@ Clique no botão abaixo para ler a comparação ou fale direto pelo WhatsApp (11
 #FrotaEmpresarial #ConsorcioCaminhoes #LinhaAmarela #ConsorcioPJ #AdemiconSP #Tatuape #CapitalDeGiro
 
 ---
+
+## Post 9 · 31 DE DEZEMBRO DE 2026 (Quinta-feira · Virada de Ano — Planejamento 2027)
+
+**Título / Assunto:**  
+Planeje 2027 Sem Juros: Imóvel, Automóvel ou Frota com Consultoria Dedicada no Tatuapé
+
+**Link Oficial do Botão (CTA):**  
+`https://consorcioimovelsemjuros.com.br/simulador/`
+
+**Prompt da Imagem (NanoBanana):**  
+`Fotografia editorial realista em escritório moderno no Tatuapé, São Paulo, mesa de madeira clara organizada para planejamento de início de ano com agenda fechada em capa grafite, caneta metálica, notebook fechado e café em xícara de porcelana branca sob luz natural suave da manhã, tons neutros em marfim e verde-escuro discreto, sem texto na imagem, 4:3.`
+
+**Texto para Copiar e Colar (Google Meu Negócio / Redes Sociais):**
+Que 2027 seja o ano em que você tira seus planos do papel com planejamento e sem pagar juros compostos.
+
+A equipe da Consórcio Imóvel Sem Juros, liderada por Anny Costa (Prêmio Top Front 2026 — Número 1 em vendas da Ademicon no Brasil), deseja a todos os mais de 2.000 clientes e parceiros um excelente encerramento de ano e um 2027 de grandes conquistas.
+
+Se a sua meta para o próximo ano é comprar um imóvel (cartas de R$ 55 mil a R$ 10 milhões em até 200 meses), trocar de carro sem entrada obrigatória ou ampliar a frota no CNPJ preservando capital de giro, já deixe sua simulação pronta hoje.
+
+Atendimento presencial na Rua Monte Serrat, 295 – Tatuapé, São Paulo – SP (09h às 18h, e na Web 24h com nosso Agente Virtual) e consultoria online para mais 7 estados.
+
+Clique no botão abaixo para simular sua carta para 2027 ou chame no WhatsApp (11) 99193-7930.
+#Feliz2027 #Planejamento2027 #ConsorcioSemJuros #Ademicon #Tatuape #SaoPaulo #ConsorcioImovelSemJuros
+
+---
