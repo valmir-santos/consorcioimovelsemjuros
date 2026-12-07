@@ -1,34 +1,34 @@
 # Relação de Posts do Blog — Consórcio Imóvel Sem Juros
 
-> **Cadência de publicação:** 2 novos artigos por semana (Terças e Sextas, do dia 1º até o final do mês), seguindo `conteudo/regras-editoriais.md` e `conteudo/fatos.md`.
+> **Cadência de publicação:** 2 artigos por semana (Terças e Sextas), seguindo `conteudo/regras-editoriais.md` e `conteudo/fatos.md`.
 
 ---
 
-## 1. Artigos já publicados no ar (8 guias)
+## 1. Artigos já publicados no ar (11 guias)
 
-| # | Cluster | Slug / URL | Status | Palavra-alvo |
+| # | Publicação | Categoria | Slug / URL | Status |
 |---|---|---|---|---|
-| 01 | Imóvel (Pilar) | `/blog/consorcio-de-imovel-como-funciona/` | `escrito` | como funciona consórcio imóvel |
-| 02 | Imóvel | `/blog/lance-embutido-consorcio/` | `escrito` | lance embutido consórcio |
-| 03 | Imóvel | `/blog/nao-contemplado-consorcio/` | `escrito` | não fui contemplado no consórcio |
-| 04 | Imóvel | `/blog/consorcio-ou-financiamento-imovel/` | `escrito` | consórcio ou financiamento imóvel |
-| 05 | Automóvel (Pilar) | `/blog/consorcio-de-automovel-como-funciona/` | `escrito` | como funciona consórcio de automóvel |
-| 06 | Automóvel | `/blog/como-dar-lance-consorcio-automovel/` | `escrito` | como dar lance no consórcio de automóvel |
-| 07 | Máquinas Pesadas (Pilar) | `/blog/consorcio-de-maquinas-pesadas-cnpj/` | `escrito` | consórcio de máquinas pesadas no CNPJ |
-| 08 | Máquinas Pesadas | `/blog/consorcio-ou-financiamento-caminhoes-maquinas/` | `escrito` | consórcio ou financiamento de caminhões e máquinas |
+| 01 | `01/12/2026` | Imóvel (Pilar) | `/blog/consorcio-de-imovel-como-funciona/` | `escrito` |
+| 02 | `01/12/2026` | Imóvel | `/blog/lance-embutido-consorcio/` | `escrito` |
+| 03 | `01/12/2026` | Imóvel | `/blog/nao-contemplado-consorcio/` | `escrito` |
+| 04 | `01/12/2026` | Imóvel | `/blog/consorcio-ou-financiamento-imovel/` | `escrito` |
+| 05 | `03/12/2026` | Automóvel (Pilar) | `/blog/consorcio-de-automovel-como-funciona/` | `escrito` |
+| 06 | `03/12/2026` | Automóvel | `/blog/como-dar-lance-consorcio-automovel/` | `escrito` |
+| 07 | `03/12/2026` | Máquinas Pesadas (Pilar) | `/blog/consorcio-de-maquinas-pesadas-cnpj/` | `escrito` |
+| 08 | `03/12/2026` | Máquinas Pesadas | `/blog/consorcio-ou-financiamento-caminhoes-maquinas/` | `escrito` |
+| 09 | `07/12/2026` | Imóvel | `/blog/fgts-consorcio-imovel/` | `escrito` |
+| 10 | `07/12/2026` | Automóvel | `/blog/consorcio-ou-financiamento-carro/` | `escrito` |
+| 11 | `07/12/2026` | Máquinas Pesadas | `/blog/consorcio-caminhoes-transportadoras/` | `escrito` |
 
 ---
 
-## 2. Relação Mensal de Novos Posts do Blog (2 posts/semana · Dia 01 ao Dia 29)
+## 2. Agenda do Restante de Dezembro/2026 (2 posts/semana · Terças e Sextas)
 
-| Data | Dia | Cluster | Título / Pauta | Slug proposto | Palavra-alvo | Status |
+| Data | Dia | Categoria | Título / Pauta | Slug proposto | Palavra-alvo | Status |
 |---|---|---|---|---|---|---|
-| **01/01/2027** | Sexta | Imóvel | Como usar o FGTS no consórcio de imóvel: lance, quitação e regras da Caixa | `/blog/fgts-consorcio-imovel/` | fgts consórcio imóvel | `escrito` |
-| **05/01/2027** | Terça | Imóvel | Consórcio de imóvel para construção e reforma: como funciona a liberação por etapas | `/blog/consorcio-imovel-construcao-reforma/` | consórcio para construção e reforma | `planejado` |
-| **08/01/2027** | Sexta | Automóvel | Consórcio ou financiamento de carro: comparativo real de parcela e custo total | `/blog/consorcio-ou-financiamento-carro/` | consórcio ou financiamento de carro | `escrito` |
-| **12/01/2027** | Terça | Máquinas PJ | Consórcio de caminhões para transportadoras e autônomos: prazos e regras no CNPJ | `/blog/consorcio-caminhoes-transportadoras/` | consórcio de caminhões transportadora | `escrito` |
-| **15/01/2027** | Sexta | Como Funciona | Taxa de administração, fundo de reserva e seguro no consórcio: o que entra na parcela | `/blog/taxa-administracao-fundo-reserva-consorcio/` | taxa de administração consórcio | `planejado` |
-| **19/01/2027** | Terça | Imóvel | Quitar financiamento imobiliário com carta de crédito de consórcio: quando vale a pena | `/blog/quitar-financiamento-com-consorcio-imovel/` | quitar financiamento com consórcio | `planejado` |
-| **22/01/2027** | Sexta | Automóvel | Posso comprar carro seminovo ou usado com carta de consórcio? Regras de ano e vistoria | `/blog/comprar-carro-seminovo-com-consorcio/` | consórcio carro seminovo regras | `planejado` |
-| **26/01/2027** | Terça | Máquinas PJ | Consórcio de tratores e máquinas agrícolas para agronegócio e produtores rurais | `/blog/consorcio-tratores-maquinas-agricolas/` | consórcio de tratores e máquinas agrícolas | `planejado` |
-| **29/01/2027** | Sexta | Como Funciona | Carta de crédito contemplada ou entrar em grupo aberto? Diferenças e cuidados | `/blog/carta-contemplada-ou-grupo-aberto/` | carta contemplada ou grupo aberto | `planejado` |
+| **11/12/2026** | Sexta | Imóvel | Consórcio de imóvel para construção e reforma: como funciona a liberação por etapas | `/blog/consorcio-imovel-construcao-reforma/` | consórcio para construção e reforma | `planejado` |
+| **15/12/2026** | Terça | Como Funciona | Taxa de administração, fundo de reserva e seguro no consórcio: o que entra na parcela | `/blog/taxa-administracao-fundo-reserva-consorcio/` | taxa de administração consórcio | `planejado` |
+| **18/12/2026** | Sexta | Imóvel | Quitar financiamento imobiliário com carta de crédito de consórcio: quando vale a pena | `/blog/quitar-financiamento-com-consorcio-imovel/` | quitar financiamento com consórcio | `planejado` |
+| **22/12/2026** | Terça | Automóvel | Posso comprar carro seminovo ou usado com carta de consórcio? Regras de ano e vistoria | `/blog/comprar-carro-seminovo-com-consorcio/` | consórcio carro seminovo regras | `planejado` |
+| **25/12/2026** | Sexta | Máquinas PJ | Consórcio de tratores e máquinas agrícolas para agronegócio e produtores rurais | `/blog/consorcio-tratores-maquinas-agricolas/` | consórcio de tratores e máquinas agrícolas | `planejado` |
+| **29/12/2026** | Terça | Como Funciona | Carta de crédito contemplada ou entrar em grupo aberto? Diferenças e cuidados | `/blog/carta-contemplada-ou-grupo-aberto/` | carta contemplada ou grupo aberto | `planejado` |
