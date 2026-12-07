@@ -23,10 +23,10 @@
 
 | Data | Dia | Cluster | Título / Pauta | Slug proposto | Palavra-alvo | Status |
 |---|---|---|---|---|---|---|
-| **01/01/2027** | Sexta | Imóvel | Como usar o FGTS no consórcio de imóvel: lance, quitação e regras da Caixa | `/blog/fgts-consorcio-imovel/` | fgts consórcio imóvel | `planejado` |
+| **01/01/2027** | Sexta | Imóvel | Como usar o FGTS no consórcio de imóvel: lance, quitação e regras da Caixa | `/blog/fgts-consorcio-imovel/` | fgts consórcio imóvel | `escrito` |
 | **05/01/2027** | Terça | Imóvel | Consórcio de imóvel para construção e reforma: como funciona a liberação por etapas | `/blog/consorcio-imovel-construcao-reforma/` | consórcio para construção e reforma | `planejado` |
-| **08/01/2027** | Sexta | Automóvel | Consórcio ou financiamento de carro: comparativo real de parcela e custo total | `/blog/consorcio-ou-financiamento-carro/` | consórcio ou financiamento de carro | `planejado` |
-| **12/01/2027** | Terça | Máquinas PJ | Consórcio de caminhões para transportadoras e autônomos: prazos e regras no CNPJ | `/blog/consorcio-caminhoes-transportadoras/` | consórcio de caminhões transportadora | `planejado` |
+| **08/01/2027** | Sexta | Automóvel | Consórcio ou financiamento de carro: comparativo real de parcela e custo total | `/blog/consorcio-ou-financiamento-carro/` | consórcio ou financiamento de carro | `escrito` |
+| **12/01/2027** | Terça | Máquinas PJ | Consórcio de caminhões para transportadoras e autônomos: prazos e regras no CNPJ | `/blog/consorcio-caminhoes-transportadoras/` | consórcio de caminhões transportadora | `escrito` |
 | **15/01/2027** | Sexta | Como Funciona | Taxa de administração, fundo de reserva e seguro no consórcio: o que entra na parcela | `/blog/taxa-administracao-fundo-reserva-consorcio/` | taxa de administração consórcio | `planejado` |
 | **19/01/2027** | Terça | Imóvel | Quitar financiamento imobiliário com carta de crédito de consórcio: quando vale a pena | `/blog/quitar-financiamento-com-consorcio-imovel/` | quitar financiamento com consórcio | `planejado` |
 | **22/01/2027** | Sexta | Automóvel | Posso comprar carro seminovo ou usado com carta de consórcio? Regras de ano e vistoria | `/blog/comprar-carro-seminovo-com-consorcio/` | consórcio carro seminovo regras | `planejado` |

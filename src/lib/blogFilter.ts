@@ -106,6 +106,21 @@ export const CLUSTER_ARTICLES: BlogArticleItem[] = [
     category: 'maquinas',
     isPillar: false,
   },
+  {
+    slug: 'fgts-consorcio-imovel',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-ou-financiamento-carro',
+    category: 'automovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-caminhoes-transportadoras',
+    category: 'maquinas',
+    isPillar: false,
+  },
 ];
 
 export function isValidBlogCategory(value: string): value is BlogCategoryId {

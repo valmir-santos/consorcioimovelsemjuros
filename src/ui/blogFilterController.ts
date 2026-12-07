@@ -87,25 +87,25 @@ export function initBlogFilter(): void {
       { kicker: string; title: string; href: string; linkText: string }
     > = {
       todos: {
-        kicker: 'Todos os clusters · Imóvel, Automóvel e Máquinas PJ',
+        kicker: 'Todos os guias · Imóvel, Automóvel e Máquinas PJ',
         title: 'Todos os guias publicados no blog',
         href: '/simulador/',
         linkText: 'Abrir simulador de consórcio →',
       },
       imovel: {
-        kicker: 'Cluster 1 · Imóvel',
+        kicker: 'Guias · Consórcio de Imóvel',
         title: 'Consórcio de Imóvel — Guia completo e casos difíceis',
         href: '/consorcio-de-imovel/',
         linkText: 'Ir para a página de Consórcio de Imóvel →',
       },
       automovel: {
-        kicker: 'Cluster 2 · Automóvel',
+        kicker: 'Guias · Consórcio de Automóvel',
         title: 'Consórcio de Automóvel — Guias e estratégias de lance',
         href: '/consorcio-de-automovel/',
         linkText: 'Ir para a página de Consórcio de Automóvel →',
       },
       maquinas: {
-        kicker: 'Cluster 3 · Máquinas Pesadas (PJ)',
+        kicker: 'Guias PJ · Máquinas Pesadas',
         title: 'Consórcio de Máquinas Pesadas — Frotas e linha amarela',
         href: '/consorcio-de-maquinas-pesadas/',
         linkText: 'Ir para a página de Máquinas Pesadas PJ →',

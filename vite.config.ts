@@ -76,6 +76,18 @@ export default defineConfig(() => {
             __dirname,
             'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
           ),
+          blogFgtsImovel: path.resolve(
+            __dirname,
+            'blog/fgts-consorcio-imovel/index.html',
+          ),
+          blogCarroComparacao: path.resolve(
+            __dirname,
+            'blog/consorcio-ou-financiamento-carro/index.html',
+          ),
+          blogCaminhoesTransportadoras: path.resolve(
+            __dirname,
+            'blog/consorcio-caminhoes-transportadoras/index.html',
+          ),
           simulador: path.resolve(__dirname, 'simulador/index.html'),
           politicaPrivacidade: path.resolve(
             __dirname,

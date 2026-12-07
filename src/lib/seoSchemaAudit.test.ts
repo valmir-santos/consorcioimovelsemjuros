@@ -23,6 +23,9 @@ const ALL_PAGES = [
   'blog/como-dar-lance-consorcio-automovel/index.html',
   'blog/consorcio-de-maquinas-pesadas-cnpj/index.html',
   'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
+  'blog/fgts-consorcio-imovel/index.html',
+  'blog/consorcio-ou-financiamento-carro/index.html',
+  'blog/consorcio-caminhoes-transportadoras/index.html',
   'politica-de-privacidade/index.html',
   'termos-de-uso/index.html',
 ];
@@ -36,6 +39,9 @@ const BLOG_ARTICLES = [
   'blog/como-dar-lance-consorcio-automovel/index.html',
   'blog/consorcio-de-maquinas-pesadas-cnpj/index.html',
   'blog/consorcio-ou-financiamento-caminhoes-maquinas/index.html',
+  'blog/fgts-consorcio-imovel/index.html',
+  'blog/consorcio-ou-financiamento-carro/index.html',
+  'blog/consorcio-caminhoes-transportadoras/index.html',
 ];
 
 const FAQ_PAGES = [
