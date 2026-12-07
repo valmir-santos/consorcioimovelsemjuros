@@ -18,7 +18,15 @@ export function initBlogFilter(): void {
   const articleEls = Array.from(
     document.querySelectorAll<HTMLElement>('[data-blog-article]'),
   );
+  const upcomingEls = Array.from(
+    document.querySelectorAll<HTMLElement>('[data-blog-upcoming]'),
+  );
   const clusterWrap = document.getElementById('blog-cluster-imovel');
+  const clusterKicker = document.getElementById('blog-cluster-kicker');
+  const clusterTitle = document.getElementById('h2-cluster-imovel');
+  const clusterServiceLink = document.getElementById(
+    'blog-cluster-service-link',
+  ) as HTMLAnchorElement | null;
   const countEl = document.getElementById('blog-results-count');
   const emptyEl = document.getElementById('blog-empty-state');
   const emptyTitle = document.getElementById('blog-empty-title');
@@ -68,6 +76,55 @@ export function initBlogFilter(): void {
         visibleCount += 1;
       }
     });
+
+    upcomingEls.forEach((el) => {
+      const upCat = el.dataset.blogUpcoming ?? '';
+      el.hidden = !(category === 'todos' || upCat === category);
+    });
+
+    const clusterHeaders: Record<
+      BlogCategoryId,
+      { kicker: string; title: string; href: string; linkText: string }
+    > = {
+      todos: {
+        kicker: 'Todos os clusters · Imóvel, Automóvel e Máquinas PJ',
+        title: 'Todos os guias publicados no blog',
+        href: '/simulador/',
+        linkText: 'Abrir simulador de consórcio →',
+      },
+      imovel: {
+        kicker: 'Cluster 1 · Imóvel',
+        title: 'Consórcio de Imóvel — Guia completo e casos difíceis',
+        href: '/consorcio-de-imovel/',
+        linkText: 'Ir para a página de Consórcio de Imóvel →',
+      },
+      automovel: {
+        kicker: 'Cluster 2 · Automóvel',
+        title: 'Consórcio de Automóvel — Guias e estratégias de lance',
+        href: '/consorcio-de-automovel/',
+        linkText: 'Ir para a página de Consórcio de Automóvel →',
+      },
+      maquinas: {
+        kicker: 'Cluster 3 · Máquinas Pesadas (PJ)',
+        title: 'Consórcio de Máquinas Pesadas — Frotas e linha amarela',
+        href: '/consorcio-de-maquinas-pesadas/',
+        linkText: 'Ir para a página de Máquinas Pesadas PJ →',
+      },
+      'como-funciona': {
+        kicker: 'Regras gerais · BACEN',
+        title: 'Como funciona o consórcio',
+        href: '/como-funciona/',
+        linkText: 'Ir para Como Funciona →',
+      },
+    };
+
+    const headerMeta = clusterHeaders[category];
+    if (clusterKicker) clusterKicker.textContent = headerMeta.kicker;
+    if (clusterTitle) clusterTitle.textContent = headerMeta.title;
+    if (clusterServiceLink) {
+      clusterServiceLink.href = headerMeta.href;
+      clusterServiceLink.textContent = headerMeta.linkText;
+    }
 
     if (clusterWrap) {
       clusterWrap.hidden = visibleCount === 0;
