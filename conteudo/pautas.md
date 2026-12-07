@@ -27,8 +27,8 @@
 | Data | Dia | Categoria | Título / Pauta | Slug proposto | Palavra-alvo | Status |
 |---|---|---|---|---|---|---|
 | **11/12/2026** | Sexta | Imóvel | Consórcio de imóvel para construção e reforma: como funciona a liberação por etapas | `/blog/consorcio-imovel-construcao-reforma/` | consórcio para construção e reforma | `planejado` |
-| **15/12/2026** | Terça | Como Funciona | Taxa de administração, fundo de reserva e seguro no consórcio: o que entra na parcela | `/blog/taxa-administracao-fundo-reserva-consorcio/` | taxa de administração consórcio | `planejado` |
+| **15/12/2026** | Terça | Como Funciona | Taxa de administração, fundo de reserva e seguro no consórcio: o que entra na parcela | `/blog/taxa-administracao-fundo-reserva-consorcio/` | taxa de administração consórcio | `escrito` |
 | **18/12/2026** | Sexta | Imóvel | Quitar financiamento imobiliário com carta de crédito de consórcio: quando vale a pena | `/blog/quitar-financiamento-com-consorcio-imovel/` | quitar financiamento com consórcio | `planejado` |
 | **22/12/2026** | Terça | Automóvel | Posso comprar carro seminovo ou usado com carta de consórcio? Regras de ano e vistoria | `/blog/comprar-carro-seminovo-com-consorcio/` | consórcio carro seminovo regras | `planejado` |
 | **25/12/2026** | Sexta | Máquinas PJ | Consórcio de tratores e máquinas agrícolas para agronegócio e produtores rurais | `/blog/consorcio-tratores-maquinas-agricolas/` | consórcio de tratores e máquinas agrícolas | `planejado` |
-| **29/12/2026** | Terça | Como Funciona | Carta de crédito contemplada ou entrar em grupo aberto? Diferenças e cuidados | `/blog/carta-contemplada-ou-grupo-aberto/` | carta contemplada ou grupo aberto | `planejado` |
+| **29/12/2026** | Terça | Como Funciona | Carta de crédito contemplada ou entrar em grupo aberto? Diferenças e cuidados | `/blog/carta-contemplada-ou-grupo-aberto/` | carta contemplada ou grupo aberto | `escrito` |

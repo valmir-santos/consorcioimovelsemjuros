@@ -88,6 +88,14 @@ export default defineConfig(() => {
             __dirname,
             'blog/consorcio-caminhoes-transportadoras/index.html',
           ),
+          blogTaxaAdministracao: path.resolve(
+            __dirname,
+            'blog/taxa-administracao-fundo-reserva-consorcio/index.html',
+          ),
+          blogCartaContemplada: path.resolve(
+            __dirname,
+            'blog/carta-contemplada-ou-grupo-aberto/index.html',
+          ),
           simulador: path.resolve(__dirname, 'simulador/index.html'),
           politicaPrivacidade: path.resolve(
             __dirname,

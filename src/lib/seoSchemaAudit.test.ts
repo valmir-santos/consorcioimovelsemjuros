@@ -26,6 +26,8 @@ const ALL_PAGES = [
   'blog/fgts-consorcio-imovel/index.html',
   'blog/consorcio-ou-financiamento-carro/index.html',
   'blog/consorcio-caminhoes-transportadoras/index.html',
+  'blog/taxa-administracao-fundo-reserva-consorcio/index.html',
+  'blog/carta-contemplada-ou-grupo-aberto/index.html',
   'politica-de-privacidade/index.html',
   'termos-de-uso/index.html',
 ];
@@ -42,6 +44,8 @@ const BLOG_ARTICLES = [
   'blog/fgts-consorcio-imovel/index.html',
   'blog/consorcio-ou-financiamento-carro/index.html',
   'blog/consorcio-caminhoes-transportadoras/index.html',
+  'blog/taxa-administracao-fundo-reserva-consorcio/index.html',
+  'blog/carta-contemplada-ou-grupo-aberto/index.html',
 ];
 
 const FAQ_PAGES = [

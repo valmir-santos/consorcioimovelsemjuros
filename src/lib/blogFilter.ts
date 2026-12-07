@@ -121,6 +121,16 @@ export const CLUSTER_ARTICLES: BlogArticleItem[] = [
     category: 'maquinas',
     isPillar: false,
   },
+  {
+    slug: 'taxa-administracao-fundo-reserva-consorcio',
+    category: 'como-funciona',
+    isPillar: false,
+  },
+  {
+    slug: 'carta-contemplada-ou-grupo-aberto',
+    category: 'como-funciona',
+    isPillar: false,
+  },
 ];
 
 export function isValidBlogCategory(value: string): value is BlogCategoryId {
