@@ -14,10 +14,12 @@ export function initContactForm(): void {
   const phoneInput = document.getElementById('proposta-telefone') as HTMLInputElement | null;
   const serviceSelect = document.getElementById('proposta-servico') as HTMLSelectElement | null;
   const notesInput = document.getElementById('proposta-obs') as HTMLTextAreaElement | null;
+  const optInInput = document.getElementById('proposta-optin') as HTMLInputElement | null;
 
   const nameError = document.getElementById('proposta-nome-erro');
   const phoneError = document.getElementById('proposta-telefone-erro');
   const serviceError = document.getElementById('proposta-servico-erro');
+  const optInError = document.getElementById('proposta-optin-erro');
 
   const successPanel = document.getElementById('proposta-sucesso');
   const summaryText = document.getElementById('proposta-resumo');
@@ -62,11 +64,15 @@ export function initContactForm(): void {
       phone: phoneInput.value,
       service: serviceSelect.value,
       notes: notesInput?.value ?? '',
+      optIn: optInInput ? optInInput.checked : false,
     });
 
     setFieldError(nameInput, nameError, result.errors.name);
     setFieldError(phoneInput, phoneError, result.errors.phone);
     setFieldError(serviceSelect, serviceError, result.errors.service);
+    if (optInInput) {
+      setFieldError(optInInput, optInError, result.errors.optIn);
+    }
 
     if (!result.valid || !result.sanitized) {
       if (result.errors.name) {
@@ -75,6 +81,8 @@ export function initContactForm(): void {
         phoneInput.focus();
       } else if (result.errors.service) {
         serviceSelect.focus();
+      } else if (result.errors.optIn && optInInput) {
+        optInInput.focus();
       }
       return;
     }
@@ -83,11 +91,13 @@ export function initContactForm(): void {
     const whatsappHref = buildProposalWhatsAppUrl(sanitized);
 
     if (summaryText) {
-      summaryText.textContent = `Solicitação preparada para ${sanitized.name}, telefone ${sanitized.phoneFormatted} — ${sanitized.service}. Clique abaixo para abrir a conversa com o consultor no WhatsApp com seus dados preenchidos.`;
+      summaryText.textContent = `Solicitação preparada para ${sanitized.name}, telefone ${sanitized.phoneFormatted} — ${sanitized.service}. Caso o WhatsApp não tenha aberto automaticamente, clique abaixo para iniciar a conversa.`;
     }
     if (waContinueLink) {
       waContinueLink.href = whatsappHref;
     }
+
+    window.open(whatsappHref, '_blank', 'noopener,noreferrer');
 
     form.hidden = true;
     successPanel.hidden = false;

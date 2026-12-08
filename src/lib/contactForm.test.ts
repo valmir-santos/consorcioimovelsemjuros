@@ -12,17 +12,20 @@ test('validateProposalForm rejects empty and malformed inputs', () => {
     name: '   ',
     phone: '',
     service: '',
+    optIn: false,
   });
   assert.equal(empty.valid, false);
   assert.ok(empty.errors.name);
   assert.ok(empty.errors.phone);
   assert.ok(empty.errors.service);
+  assert.ok(empty.errors.optIn);
   assert.equal(empty.sanitized, null);
 
   const shortPhone = validateProposalForm({
     name: 'Carlos Eduardo',
     phone: '119999',
     service: 'Consórcio de Imóvel',
+    optIn: true,
   });
   assert.equal(shortPhone.valid, false);
   assert.ok(shortPhone.errors.phone);
@@ -34,6 +37,7 @@ test('validateProposalForm accepts valid 10 and 11 digit Brazilian phones and bu
     phone: '(11) 98765-4321',
     service: 'Consórcio de Máquinas Pesadas (CNPJ)',
     notes: 'Escavadeira para construtora em SP',
+    optIn: true,
   });
 
   assert.equal(res.valid, true);

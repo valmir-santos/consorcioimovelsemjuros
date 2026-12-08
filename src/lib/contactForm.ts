@@ -10,12 +10,14 @@ export interface ProposalFormInput {
   phone: string;
   service: string;
   notes?: string;
+  optIn?: boolean;
 }
 
 export interface ProposalValidationErrors {
   name?: string;
   phone?: string;
   service?: string;
+  optIn?: string;
 }
 
 export interface ProposalValidationResult {
@@ -71,6 +73,10 @@ export function validateProposalForm(
   );
   if (!matchedService) {
     errors.service = 'Selecione a modalidade de consórcio desejada.';
+  }
+
+  if (input.optIn !== true) {
+    errors.optIn = 'Marque a caixa de autorização para receber mensagens sobre sua simulação.';
   }
 
   if (Object.keys(errors).length > 0 || !matchedService) {

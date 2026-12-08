@@ -428,10 +428,7 @@
                 Prefere organizar os dados antes de abrir o WhatsApp?
               </h2>
               <p class="mt-2 text-sm text-[#63676E]">
-                Preencha os 3 campos abaixo para montar seu pedido já organizado para nossa equipe no Tatuapé.
-                <span class="block mt-1 text-xs text-[#165B3D] font-medium">
-                  [VOCÊ ESCOLHE: manter só o botão de WhatsApp ou também este formulário]
-                </span>
+                Preencha os campos abaixo para montar seu pedido já organizado para nossa equipe no Tatuapé.
               </p>
 
               <form id="proposta-form" novalidate class="mt-6 space-y-5">
@@ -498,11 +495,29 @@
                   ></textarea>
                 </div>
 
+                <div class="pt-1">
+                  <label class="flex items-start gap-3 text-xs sm:text-sm text-[#3D4045] leading-relaxed cursor-pointer">
+                    <input
+                      id="proposta-optin"
+                      name="optin"
+                      type="checkbox"
+                      required
+                      class="mt-0.5 w-4 h-4 shrink-0 accent-[#165B3D] rounded-[2px] cursor-pointer"
+                    />
+                    <span>
+                      Concordo em receber mensagens (WhatsApp, RCS ou SMS) da <strong>Consórcio Imóvel Sem Juros</strong> sobre minha simulação e atendimento de consórcio, conforme a
+                      <a href="/politica-de-privacidade/#opt-in-mensagens" class="font-semibold text-[#141619] underline underline-offset-2 hover:text-[#165B3D]">Política de Privacidade</a>
+                      (podendo cancelar a qualquer momento respondendo <strong>SAIR</strong>).
+                    </span>
+                  </label>
+                  <p id="proposta-optin-erro" role="alert" hidden class="mt-1.5 text-xs font-medium text-red-700"></p>
+                </div>
+
                 <button
                   type="submit"
                   class="w-full inline-flex items-center justify-center px-6 py-3.5 text-base font-semibold text-white bg-[#141619] hover:bg-[#165B3D] rounded transition-colors duration-150 cursor-pointer"
                 >
-                  Preparar solicitação de simulação
+                  Preparar e abrir WhatsApp
                 </button>
               </form>
 
