@@ -96,6 +96,58 @@ export default defineConfig(() => {
             __dirname,
             'blog/carta-contemplada-ou-grupo-aberto/index.html',
           ),
+          blogSched1: path.resolve(
+            __dirname,
+            'blog/consorcio-imovel-construcao-reforma/index.html',
+          ),
+          blogSched2: path.resolve(
+            __dirname,
+            'blog/quitar-financiamento-com-consorcio-imovel/index.html',
+          ),
+          blogSched3: path.resolve(
+            __dirname,
+            'blog/comprar-carro-seminovo-com-consorcio/index.html',
+          ),
+          blogSched4: path.resolve(
+            __dirname,
+            'blog/consorcio-tratores-maquinas-agricolas/index.html',
+          ),
+          blogSched5: path.resolve(
+            __dirname,
+            'blog/consorcio-para-comprar-terreno/index.html',
+          ),
+          blogSched6: path.resolve(
+            __dirname,
+            'blog/juntar-cartas-de-credito-consorcio-imovel/index.html',
+          ),
+          blogSched7: path.resolve(
+            __dirname,
+            'blog/consorcio-carro-aplicativo-frota-leve/index.html',
+          ),
+          blogSched8: path.resolve(
+            __dirname,
+            'blog/consorcio-sala-comercial-galpao-cnpj/index.html',
+          ),
+          blogSched9: path.resolve(
+            __dirname,
+            'blog/atraso-parcela-consorcio-regras/index.html',
+          ),
+          blogSched10: path.resolve(
+            __dirname,
+            'blog/consorcio-escavadeira-retroescavadeira-obra/index.html',
+          ),
+          blogSched11: path.resolve(
+            __dirname,
+            'blog/transferencia-cota-consorcio-regras/index.html',
+          ),
+          blogSched12: path.resolve(
+            __dirname,
+            'blog/consorcio-imovel-renda-aluguel/index.html',
+          ),
+          blogSched13: path.resolve(
+            __dirname,
+            'blog/consorcio-caminhao-seminovo-regras/index.html',
+          ),
           simulador: path.resolve(__dirname, 'simulador/index.html'),
           politicaPrivacidade: path.resolve(
             __dirname,

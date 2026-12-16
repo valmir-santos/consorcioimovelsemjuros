@@ -74,6 +74,71 @@ export const ARTIGOS: ArtigoAgendado[] = [
     date: '2026-12-07T06:00:00-03:00',
     category: 'como-funciona',
   },
+  {
+    slug: 'consorcio-imovel-construcao-reforma',
+    date: '2026-12-16T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'quitar-financiamento-com-consorcio-imovel',
+    date: '2026-12-18T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'comprar-carro-seminovo-com-consorcio',
+    date: '2026-12-22T06:00:00-03:00',
+    category: 'automovel',
+  },
+  {
+    slug: 'consorcio-tratores-maquinas-agricolas',
+    date: '2026-12-25T06:00:00-03:00',
+    category: 'maquinas',
+  },
+  {
+    slug: 'consorcio-para-comprar-terreno',
+    date: '2027-01-01T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'juntar-cartas-de-credito-consorcio-imovel',
+    date: '2027-01-05T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'consorcio-carro-aplicativo-frota-leve',
+    date: '2027-01-08T06:00:00-03:00',
+    category: 'automovel',
+  },
+  {
+    slug: 'consorcio-sala-comercial-galpao-cnpj',
+    date: '2027-01-12T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'atraso-parcela-consorcio-regras',
+    date: '2027-01-15T06:00:00-03:00',
+    category: 'como-funciona',
+  },
+  {
+    slug: 'consorcio-escavadeira-retroescavadeira-obra',
+    date: '2027-01-19T06:00:00-03:00',
+    category: 'maquinas',
+  },
+  {
+    slug: 'transferencia-cota-consorcio-regras',
+    date: '2027-01-22T06:00:00-03:00',
+    category: 'como-funciona',
+  },
+  {
+    slug: 'consorcio-imovel-renda-aluguel',
+    date: '2027-01-26T06:00:00-03:00',
+    category: 'imovel',
+  },
+  {
+    slug: 'consorcio-caminhao-seminovo-regras',
+    date: '2027-01-29T06:00:00-03:00',
+    category: 'maquinas',
+  },
 ];
 
 export function isPublished(

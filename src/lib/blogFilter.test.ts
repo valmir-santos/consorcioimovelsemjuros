@@ -20,20 +20,20 @@ test('isValidBlogCategory accepts known categories and rejects arbitrary strings
 
 test('filterArticlesByCategory returns pillar and cluster articles by category', () => {
   const all = filterArticlesByCategory(CLUSTER_ARTICLES, 'todos');
-  assert.equal(all.length, 13);
+  assert.equal(all.length, 26);
   assert.equal(all.filter((a) => a.isPillar).length, 3);
 
   const imovel = filterArticlesByCategory(CLUSTER_ARTICLES, 'imovel');
-  assert.equal(imovel.length, 5);
+  assert.equal(imovel.length, 11);
 
   const auto = filterArticlesByCategory(CLUSTER_ARTICLES, 'automovel');
-  assert.equal(auto.length, 3);
+  assert.equal(auto.length, 5);
 
   const maquinas = filterArticlesByCategory(CLUSTER_ARTICLES, 'maquinas');
-  assert.equal(maquinas.length, 3);
+  assert.equal(maquinas.length, 6);
 
   const comoFunciona = filterArticlesByCategory(CLUSTER_ARTICLES, 'como-funciona');
-  assert.equal(comoFunciona.length, 2);
+  assert.equal(comoFunciona.length, 4);
 });
 
 test('empty categories provide valid service page redirect metadata and accurate counts', () => {

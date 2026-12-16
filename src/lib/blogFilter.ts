@@ -131,6 +131,71 @@ export const CLUSTER_ARTICLES: BlogArticleItem[] = [
     category: 'como-funciona',
     isPillar: false,
   },
+  {
+    slug: 'consorcio-imovel-construcao-reforma',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'quitar-financiamento-com-consorcio-imovel',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'comprar-carro-seminovo-com-consorcio',
+    category: 'automovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-tratores-maquinas-agricolas',
+    category: 'maquinas',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-para-comprar-terreno',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'juntar-cartas-de-credito-consorcio-imovel',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-carro-aplicativo-frota-leve',
+    category: 'automovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-sala-comercial-galpao-cnpj',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'atraso-parcela-consorcio-regras',
+    category: 'como-funciona',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-escavadeira-retroescavadeira-obra',
+    category: 'maquinas',
+    isPillar: false,
+  },
+  {
+    slug: 'transferencia-cota-consorcio-regras',
+    category: 'como-funciona',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-imovel-renda-aluguel',
+    category: 'imovel',
+    isPillar: false,
+  },
+  {
+    slug: 'consorcio-caminhao-seminovo-regras',
+    category: 'maquinas',
+    isPillar: false,
+  },
 ];
 
 export function isValidBlogCategory(value: string): value is BlogCategoryId {
