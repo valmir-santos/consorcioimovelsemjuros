@@ -1,0 +1,81 @@
+name: Publicacao Diaria do Blog
+
+on:
+  schedule:
+    # 09:15 UTC = 06:15 BRT (America/Sao_Paulo)
+    - cron: '15 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  publish-daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar artigos agendados para hoje
+        id: check
+        run: |
+          TODAY=$(TZ=America/Sao_Paulo date +%F)
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          SLUGS=$(node -e "
+            const fs = require('fs');
+            const raw = fs.readFileSync('src/data/artigos.ts', 'utf8');
+            const matches = [...raw.matchAll(/slug:\s*'([^']+)',\s*[\r\n]+\s*date:\s*'([^']+)'/g)];
+            const due = matches.filter(m => m[2].startsWith('$TODAY')).map(m => m[1]);
+            console.log(due.join(','));
+          ")
+          echo "slugs=$SLUGS" >> "$GITHUB_OUTPUT"
+          if [ -z "$SLUGS" ]; then
+            echo "Nenhum artigo agendado para $TODAY."
+            echo "has_posts=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Artigos agendados para $TODAY: $SLUGS"
+            echo "has_posts=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Acionar Deploy Hook da Vercel
+        if: steps.check.outputs.has_posts == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$VERCEL_DEPLOY_HOOK" ]; then
+            echo "Erro: secret VERCEL_DEPLOY_HOOK nao configurado."
+            exit 1
+          fi
+          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK"
+
+      - name: Aguardar publicacao e notificar IndexNow
+        if: steps.check.outputs.has_posts == 'true'
+        env:
+          SLUGS: ${{ steps.check.outputs.slugs }}
+        run: |
+          IFS=',' read -ra SLUG_ARRAY <<< "$SLUGS"
+          URL_LIST='["https://www.consorcioimovelsemjuros.com.br/blog/"'
+          for SLUG in "${SLUG_ARRAY[@]}"; do
+            TARGET="https://www.consorcioimovelsemjuros.com.br/blog/${SLUG}/"
+            echo "Aguardando $TARGET..."
+            FOUND=false
+            for i in $(seq 1 40); do
+              if curl -fsSL "$TARGET" | grep -q 'rel="canonical"'; then
+                echo "Publicado: $TARGET"
+                FOUND=true
+                break
+              fi
+              sleep 30
+            done
+            if [ "$FOUND" != "true" ]; then
+              echo "Timeout aguardando $TARGET"
+              exit 1
+            fi
+            URL_LIST="${URL_LIST},\"${TARGET}\""
+          done
+          URL_LIST="${URL_LIST}]"
+
+          curl -fsS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{
+              \"host\": \"www.consorcioimovelsemjuros.com.br\",
+              \"key\": \"9f4c2e8a7b1d4056a3c9e2f8b4d17063\",
+              \"keyLocation\": \"https://www.consorcioimovelsemjuros.com.br/9f4c2e8a7b1d4056a3c9e2f8b4d17063.txt\",
+              \"urlList\": ${URL_LIST}
+            }"

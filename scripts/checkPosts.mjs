@@ -3,12 +3,13 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const BLOG_DIR = path.join(ROOT, 'blog');
+const ARTIGOS_PATH = path.join(ROOT, 'src', 'data', 'artigos.ts');
 
 const postDirs = fs
   .readdirSync(BLOG_DIR, { withFileTypes: true })
   .filter((d) => d.isDirectory())
-  .map((d) => path.join('blog', d.name, 'index.html'))
-  .filter((rel) => fs.existsSync(path.join(ROOT, rel)));
+  .map((d) => ({ slug: d.name, rel: path.join('blog', d.name, 'index.html') }))
+  .filter((item) => fs.existsSync(path.join(ROOT, item.rel)));
 
 let errors = 0;
 
@@ -17,7 +18,25 @@ function fail(rel, msg) {
   errors++;
 }
 
-for (const rel of postDirs) {
+// Validate src/data/artigos.ts ordering (slug: followed immediately by date: in -03:00 ISO format)
+const rawArtigos = fs.readFileSync(ARTIGOS_PATH, 'utf8');
+const scheduleEntries = [
+  ...rawArtigos.matchAll(/slug:\s*'([^']+)',\s*[\r\n]+\s*date:\s*'([^']+)'/g),
+].map((m) => ({ slug: m[1], date: m[2] }));
+
+const scheduleMap = new Map();
+for (const entry of scheduleEntries) {
+  if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}-03:00$/.test(entry.date)) {
+    fail('src/data/artigos.ts', `Invalid ISO-8601 -03:00 date for ${entry.slug}: ${entry.date}`);
+  }
+  scheduleMap.set(entry.slug, new Date(entry.date).getTime());
+}
+
+for (const { slug, rel } of postDirs) {
+  if (!scheduleMap.has(slug)) {
+    fail('src/data/artigos.ts', `Missing schedule entry (slug: '${slug}' followed by date:)`);
+  }
+
   const html = fs.readFileSync(path.join(ROOT, rel), 'utf8');
 
   if (/noindex/i.test(html)) {
@@ -52,6 +71,18 @@ for (const rel of postDirs) {
   for (const requiredType of ['Article', 'BreadcrumbList', 'FAQPage']) {
     if (!schemas.some((s) => s['@type'] === requiredType)) {
       fail(rel, `Missing ${requiredType} JSON-LD`);
+    }
+  }
+
+  // Ensure no link points to a blog post with a strictly later scheduled date
+  const currentTs = scheduleMap.get(slug);
+  if (currentTs) {
+    const linkedSlugs = [...html.matchAll(/href="\/blog\/([a-z0-9-]+)\/"/gi)].map((m) => m[1]);
+    for (const targetSlug of linkedSlugs) {
+      const targetTs = scheduleMap.get(targetSlug);
+      if (targetTs && targetTs > currentTs) {
+        fail(rel, `Links to future-scheduled post /blog/${targetSlug}/`);
+      }
     }
   }
 }

@@ -1,0 +1,28 @@
+name: Checagem de Artigos do Blog
+
+on:
+  push:
+    paths:
+      - 'blog/**'
+      - 'src/data/artigos.ts'
+      - 'conteudo/**'
+      - 'scripts/checkPosts.mjs'
+  pull_request:
+    paths:
+      - 'blog/**'
+      - 'src/data/artigos.ts'
+      - 'conteudo/**'
+      - 'scripts/checkPosts.mjs'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --legacy-peer-deps
+      - run: npm run check:posts
+      - run: npm run lint
+      - run: npx tsx --test src/lib/*.test.ts
