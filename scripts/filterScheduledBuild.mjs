@@ -63,12 +63,16 @@ if (fs.existsSync(sitemapPath)) {
 // 3. Hide future article cards from dist/blog/index.html
 if (fs.existsSync(blogIndexPath)) {
   let blogHtml = fs.readFileSync(blogIndexPath, 'utf8');
-  for (const slug of futureSlugs) {
-    const escaped = slug.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    blogHtml = blogHtml.replace(
-      new RegExp(`<article[^>]*data-blog-article[^>]*>[\\s\\S]*?\\/blog\\/${escaped}\\/[\\s\\S]*?<\\/article>`, 'g'),
-      '',
-    );
-  }
+  blogHtml = blogHtml.replace(
+    /<article\b[^>]*data-blog-article[^>]*>[\s\S]*?<\/article>/g,
+    (block) => {
+      for (const slug of futureSlugs) {
+        if (block.includes(`/blog/${slug}/`)) {
+          return '';
+        }
+      }
+      return block;
+    },
+  );
   fs.writeFileSync(blogIndexPath, blogHtml, 'utf8');
 }
